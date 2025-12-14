@@ -1,0 +1,735 @@
+/* Google Font Import for Urdu/Arabic */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+
+/* Basic Settings and RTL Setup */
+body {
+    font-family: 'Noto Nastaliq Urdu', Arial, sans-serif; 
+    margin: 0;
+    padding: 0;
+    direction: rtl; 
+    text-align: right;
+    background-color: #f4f4f9; 
+    color: #333;
+}
+/* Basic Settings and RTL Setup میں Body پیڈنگ شامل کریں */
+body {
+    font-family: 'Noto Nastaliq Urdu', Arial, sans-serif; 
+    margin: 0;
+    padding: 0;
+    direction: rtl; 
+    text-align: right;
+    background-color: #f4f4f9; 
+     color: #333;
+    padding-top: 100px; /* 80px لوگو + 20px پیڈنگ کے لیے */
+}
+
+/* ---------------------------------------------------- */
+/* 8. Responsive CSS (Media Queries for Mobile) */
+/* ---------------------------------------------------- */
+
+@media (max-width: 768px) {
+    /* نئی باڈی پیڈنگ موبائل پر (جہاں ہیڈر بڑا ہو جاتا ہے) */
+    body { padding-top: 120px; } 
+
+    /* Header & Nav */
+    .main-header { flex-direction: row; flex-wrap: wrap; justify-content: space-between; }
+    /* موبائل پر لوگو کا سائز ایڈجسٹ کریں */
+    .academy-logo { 
+        height: 60px; /* موبائل پر 60px کافی ہو گا */
+    }
+    .trial-btn { order: 3; width: 100%; margin-top: 10px; }
+    /* ... باقی موبائل سٹائلز برقرار ہیں ... */
+}
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; padding: 0; margin: 0; }
+section { padding: 60px 5%; }
+.summary-section { text-align: center; }
+.teachers-bg { background-color: #e8f5e9; }
+
+/* ---------------------------------------------------- */
+/* 1. Header & Navigation */
+/* ---------------------------------------------------- */
+
+.main-header {
+    background-color: #004d40; 
+    color: white;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.academy-logo { height: 40px; width: auto; display: block; }
+.main-nav ul { display: flex; gap: 20px; }
+.main-nav a { color: white; padding: 5px 10px; transition: background-color 0.3s; }
+.main-nav a:hover, .main-nav .active a { background-color: #00796b; border-radius: 5px; }
+
+.trial-btn { background-color: #ff9800; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; transition: background-color 0.3s; text-decoration: none; }
+.trial-btn:hover { background-color: #f57c00; }
+
+.lang-toggle-btn { background-color: #f5f5f5; color: #333; border: 1px solid #ccc; padding: 8px 15px; border-radius: 5px; cursor: pointer; font-size: 14px; margin: 0 15px; transition: background-color 0.3s; font-family: inherit; }
+
+/* ---------------------------------------------------- */
+/* 2. Hero & Banner */
+/* ---------------------------------------------------- */
+
+.hero { background: url('quran_bg.jpg') no-repeat center center/cover; color: white; text-align: center; min-height: 400px; display: flex; align-items: center; justify-content: center; position: relative; }
+.hero-content { background-color: rgba(0, 0, 0, 0.4); padding: 25px; border-radius: 10px; }
+.hero-content h2 { font-size: 48px; margin-bottom: 10px; }
+.cta-button { background-color: #e53935; color: white; padding: 15px 30px; border-radius: 8px; font-weight: bold; display: inline-block; transition: background-color 0.3s; }
+.cta-button:hover { background-color: #c62828; }
+
+.page-banner { background-color: #00796b; color: white; text-align: center; padding: 60px 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); }
+.page-banner h2 { font-size: 42px; margin-bottom: 10px; }
+.page-banner p { font-size: 18px; opacity: 0.9; }
+
+/* ---------------------------------------------------- */
+/* 3. Summary & General Content Sections */
+/* ---------------------------------------------------- */
+
+.summary-section h3, .page-banner h2 { color: #004d40; }
+.teachers-bg h3 { color: #004d40; }
+.section-description { font-size: 18px; color: #555; margin-bottom: 40px; }
+
+.course-list { display: flex; justify-content: center; gap: 20px; margin-bottom: 30px; }
+.course-card { background-color: white; border: 1px solid #ddd; padding: 20px; border-radius: 10px; width: 30%; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); }
+.course-card h4 { color: #00796b; font-size: 24px; }
+.summary-btn { background-color: #00796b !important; margin-top: 20px; }
+
+/* ---------------------------------------------------- */
+/* 4. Full Detail Sections (All Pages) */
+/* ---------------------------------------------------- */
+
+.full-detail-section { padding-top: 50px; padding-bottom: 50px; flex-wrap: wrap; justify-content: center; gap: 30px; background-color: #f4f4f9; display: flex; }
+
+/* Course Detail Card */
+.course-detail-card { background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08); width: 45%; text-align: right; border-top: 5px solid #ff9800; }
+.course-detail-card h4 { color: #004d40; font-size: 26px; margin-top: 0; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+.course-detail-card li { background-color: #e8f5e9; padding: 10px; margin-bottom: 8px; border-radius: 5px; font-size: 15px; list-style: disc inside; }
+.course-detail-card li strong { font-weight: bold; }
+.select-plan-btn { background-color: #ff9800; color: white; padding: 12px 25px; border-radius: 5px; font-weight: bold; display: block; text-align: center; margin-top: 20px; }
+
+
+/* Teacher Card (Reused) */
+.teacher-list { display: flex; justify-content: center; gap: 30px; margin-bottom: 40px; width: 100%; }
+.teacher-card { background-color: white; padding: 20px; border-radius: 10px; width: 300px; box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1); transition: transform 0.3s; }
+.teacher-photo { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 4px solid #00796b; }
+.qualification { color: #777; font-size: 14px; margin-bottom: 5px; }
+
+
+/* Pricing Card (Reused) */
+.plans-container { display: flex; justify-content: center; gap: 30px; margin-top: 30px; width: 100%; }
+.plan-card { background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); width: 30%; text-align: center; position: relative; border-top: 5px solid #00796b; transition: transform 0.3s; }
+.recommended { border-top: 5px solid #ff9800; transform: scale(1.05); }
+.recommended .tag { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background-color: #e53935; color: white; padding: 5px 15px; border-radius: 50px; font-size: 14px; }
+.price { font-size: 48px; color: #00796b; font-weight: bold; margin-bottom: 20px; }
+.features { text-align: right; margin-bottom: 30px; }
+.features li { padding: 8px 0; border-bottom: 1px dashed #eee; color: #444; }
+.features li .fa-check { color: #00a65a; }
+.features li .fa-times { color: #d9534f; }
+
+
+/* About Section (Reused) */
+.about-content-container { display: flex; justify-content: space-between; align-items: center; gap: 40px; text-align: right; }
+.about-text { flex-basis: 55%; }
+.about-image { flex-basis: 40%; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); border-radius: 10px; overflow: hidden; }
+.responsive-img { width: 100%; height: auto; display: block; }
+.mission-list { text-align: right; list-style: none; padding: 0; margin-top: 15px; }
+.mission-list li { padding: 10px 0; font-size: 17px; color: #444; }
+.mission-list li i { margin-left: 10px; color: #00796b; }
+
+
+/* Contact Section (Reused) */
+.contact-container { display: flex; justify-content: center; gap: 40px; margin-top: 30px; text-align: right; }
+.contact-form { background-color: #f9f9f9; padding: 30px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); flex-basis: 60%; max-width: 600px; }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: bold; color: #004d40; }
+.form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; font-family: inherit; direction: rtl; text-align: right; }
+.submit-btn { background-color: #ff9800; color: white; border: none; padding: 15px 30px; border-radius: 5px; cursor: pointer; font-size: 18px; font-weight: bold; width: 100%; }
+.contact-info { flex-basis: 30%; padding: 30px; background-color: #e0f2f1; border-radius: 10px; text-align: right; }
+.contact-info h4 { color: #004d40; font-size: 24px; margin-top: 0; border-bottom: 2px solid #004d40; padding-bottom: 10px; }
+.contact-info a { color: #e53935; font-weight: bold; }
+
+
+/* Footer */
+footer { background-color: #333; color: white; text-align: center; padding: 20px 5%; font-size: 14px; }
+.social-links a { margin: 0 10px; color: white; transition: color 0.3s; }
+.social-links a:hover { color: #ff9800; }
+
+/* ---------------------------------------------------- */
+/* 8. Responsive CSS (Media Queries for Mobile) */
+/* ---------------------------------------------------- */
+
+@media (max-width: 768px) {
+    /* Header & Nav */
+    .main-header { flex-direction: row; flex-wrap: wrap; justify-content: space-between; }
+    .trial-btn { order: 3; width: 100%; margin-top: 10px; }
+    .menu-toggle { order: 2; margin-left: auto; margin-right: 15px; }
+    .lang-toggle-btn { order: 2; margin-right: 0; margin-left: 0; }
+    .main-nav { position: absolute; top: 60px; right: 0; width: 100%; background-color: #00796b; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); display: none; order: 4; }
+    .main-nav.active { display: block; }
+    .main-nav ul { flex-direction: column; padding: 10px 0; }
+
+    /* General Layout */
+    .hero { padding: 60px 10px; min-height: 300px; }
+    .hero-content h2 { font-size: 30px; }
+    .summary-section h3, .page-banner h2 { font-size: 28px; }
+    .course-list, .plans-container { flex-direction: column; gap: 15px; }
+    .course-card, .plan-card { width: 90%; margin: 0 auto; }
+    .full-detail-section { flex-direction: column; padding: 30px 5%; }
+    .course-detail-card, .plan-card { width: 100%; margin-bottom: 15px; }
+    .recommended { transform: scale(1.02); } /* Keep small zoom on mobile */
+    .teacher-list { flex-direction: column; align-items: center; }
+    .teacher-card { width: 90%; margin-bottom: 20px; }
+    .about-content-container { flex-direction: column; }
+    .about-image { order: -1; margin-bottom: 20px; }
+    .contact-container { flex-direction: column; gap: 20px; }
+    .contact-form, .contact-info { flex-basis: 100%; max-width: 100%; }
+}
+
+/* ---------------------------------------------------- */
+/* 9. English Mode CSS Overrides (LTR) */
+/* ---------------------------------------------------- */
+
+.english-mode { text-align: left; }
+.english-mode * { direction: ltr !important; text-align: left !important; }
+.english-mode .main-header { flex-direction: row; }
+/* ---------------------------------------------------- */
+/* Floating WhatsApp Button Styling                     */
+/* ---------------------------------------------------- */
+
+.whatsapp-float {
+    position: fixed; /* سکرین پر فکس کر دیں */
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    /* چونکہ ہماری ویب سائٹ RTL (اردو) ہے، ہم اسے دائیں طرف رکھیں گے */
+    left: 30px; 
+    
+    background-color: #25d366; /* واٹس ایپ کا سبز رنگ */
+    color: #FFF;
+    border-radius: 50px; /* گول دائرہ */
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 1000; /* یہ یقینی بناتا ہے کہ یہ دوسرے عناصر کے اوپر رہے */
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.whatsapp-float:hover {
+    background-color: #128c7e;
+    transform: scale(1.05);
+}
+
+/* ---------------------------------------------------- */
+/* Responsive CSS for WhatsApp Button (Mobile/LTR Fix)  */
+/* ---------------------------------------------------- */
+
+@media (max-width: 768px) {
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+        bottom: 20px;
+        left: 20px; /* موبائل پر بھی بائیں طرف رکھیں گے */
+    }
+}
+
+/* LTR Fix: English Mode میں اسے دائیں طرف (Right) کر دیں گے */
+.english-mode .whatsapp-float {
+    right: 30px !important;
+    left: auto !important;
+}
+/* ---------------------------------------------------- */
+/* FAQ Section Styling (Interactive Chat)               */
+/* ---------------------------------------------------- */
+
+.faq-section {
+    background-color: white;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: right;
+}
+
+.faq-item {
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    overflow: hidden; /* تاکہ جواب چھپا رہے */
+    transition: all 0.3s ease;
+}
+
+.faq-question {
+    background-color: #f8f8f8;
+    color: #004d40;
+    cursor: pointer;
+    padding: 15px 20px;
+    width: 100%;
+    border: none;
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s;
+    font-family: inherit;
+}
+
+.faq-question:hover {
+    background-color: #e0f2f1;
+}
+
+.faq-question .fa-chevron-down {
+    transition: transform 0.3s;
+}
+
+/* Active State for Question */
+.faq-question.active .fa-chevron-down {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    padding: 0 20px;
+    max-height: 0; /* جواب کو چھپانے کے لیے */
+    overflow: hidden;
+    transition: max-height 0.4s ease-out;
+    background-color: #ffffff;
+}
+
+.faq-answer p {
+    padding: 15px 0;
+    margin: 0;
+    border-top: 1px solid #eee;
+    color: #555;
+    font-size: 16px;
+}
+/* ---------------------------------------------------- */
+/* Floating FAQ/Help Button Styling                     */
+/* ---------------------------------------------------- */
+
+.faq-float {
+    position: fixed; /* سکرین پر فکس کر دیں */
+    width: 60px;
+    height: 60px;
+    bottom: 110px; /* واٹس ایپ بٹن سے 70px اوپر */
+    
+    /* اردو (RTL) موڈ میں بائیں (Left) طرف رکھیں گے */
+    left: 30px; 
+    
+    background-color: #3f51b5; /* ایک الگ رنگ: نیلا */
+    color: #FFF;
+    border-radius: 50px; /* گول دائرہ */
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 1000; 
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.faq-float:hover {
+    background-color: #303f9f;
+    transform: scale(1.05);
+}
+
+/* موبائل ڈیوائسز کے لیے ایڈجسٹمنٹ */
+@media (max-width: 768px) {
+    .faq-float {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+        bottom: 90px; /* موبائل پر واٹس ایپ سے اوپر */
+        left: 20px;
+    }
+}
+
+/* LTR Fix: English Mode میں اسے دائیں طرف (Right) کر دیں گے */
+.english-mode .faq-float {
+    right: 30px !important;
+    left: auto !important;
+}
+@media (max-width: 768px) {
+    .english-mode .faq-float {
+        right: 20px !important;
+    }
+}/* ---------------------------------------------------- */
+/* Testimonials Section Styling                         */
+/* ---------------------------------------------------- */
+
+.testimonials-section {
+    background-color: #004d40; /* ڈارک گرین پس منظر */
+    color: white;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.testimonials-section h3 {
+    color: #ff9800; /* اورنج ہیڈنگ */
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.testimonials-section .section-description {
+    color: #cfd8dc;
+    margin-bottom: 40px;
+}
+
+.testimonial-slider {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.testimonial-card {
+    background-color: white;
+    color: #333;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 350px;
+    text-align: right;
+    position: relative;
+    border-top: 5px solid #ff9800;
+}
+
+.quote-icon {
+    position: absolute;
+    top: 15px;
+    left: 20px; /* اردو کے لیے دائیں سے بائیں */
+    font-size: 30px;
+    color: #00796b;
+    opacity: 0.2;
+}
+
+.review-text {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    /* زبردستی اردو فونٹ ڈائریکشن */
+    direction: rtl; 
+    text-align: justify;
+}
+
+.reviewer-info {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.reviewer-name {
+    font-weight: bold;
+    color: #004d40;
+    display: block;
+    font-size: 16px;
+}
+
+.reviewer-location {
+    font-size: 14px;
+    color: #777;
+}
+
+/* ---------------------------------------------------- */
+/* Responsive adjustments for Testimonials */
+/* ---------------------------------------------------- */
+@media (max-width: 992px) {
+    .testimonial-slider {
+        gap: 20px;
+    }
+    .testimonial-card {
+        max-width: 45%;
+    }
+}
+@media (max-width: 768px) {
+    .testimonial-slider {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .testimonial-card {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+}
+/* LTR/English Mode Fixes */
+.english-mode .review-text {
+    text-align: left;
+    direction: ltr;
+}
+.english-mode .quote-icon {
+    left: auto;
+    right: 20px; /* LTR میں دائیں طرف شفٹ کریں */
+}.form-message {
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+    direction: rtl; 
+}
+
+.message-success {
+    background-color: #e8f5e9; /* ہلکا سبز */
+    color: #00796b; /* گہرا سبز */
+    border: 1px solid #004d40;
+}
+
+.message-error {
+    background-color: #ffebee; /* ہلکا سرخ */
+    color: #c62828; /* گہرا سرخ */
+    border: 1px solid #e53935;
+    /* ---------------------------------------------------- */
+/* Updated Teacher Card Styling                         */
+/* ---------------------------------------------------- */
+
+.teacher-card {
+    /* پرانا کوڈ برقرار رکھیں (Width: 300px, Shadow etc.) */
+    background-color: white; 
+    padding: 20px; 
+    border-radius: 10px; 
+    width: 300px; /* یا آپ کی مرضی کے مطابق چوڑائی */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1); 
+    text-align: center;
+    border-bottom: 5px solid #00796b; /* نیچے ایک گرین بار */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.teacher-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.teacher-photo {
+    width: 130px; 
+    height: 130px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    margin-bottom: 15px; 
+    border: 3px solid #ff9800; /* اورنج بارڈر */
+}
+
+.qualification, .experience {
+    color: #444; 
+    font-size: 15px; 
+    margin-bottom: 5px;
+    text-align: right;
+    padding-right: 15px;
+}
+.qualification i, .experience i {
+    color: #00796b;
+    margin-left: 10px;
+}
+
+.specialties {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #eee;
+    text-align: right;
+}
+
+.specialties h5 {
+    color: #004d40;
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.specialties ul {
+    list-style: none;
+    padding: 0;
+}
+
+.specialties li {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #555;
+}
+.specialties li i {
+    color: #ff9800;
+    margin-left: 8px;
+}
+
+.profile-contact-btn {
+    display: block;
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #e53935; /* سرخ بٹن */
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.profile-contact-btn:hover {
+    background-color: #c62828;
+}
+
+.note {
+    font-style: italic;
+    color: #777;
+    margin-top: 30px;
+    font-size: 14px;
+}/* ---------------------------------------------------- */
+/* Timezone Converter Section Styling                   */
+/* ---------------------------------------------------- */
+.converter-section {
+    background-color: #f4f4f4;
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.converter-box {
+    max-width: 600px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #004d40; /* ڈارک گرین */
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+    /* LTR فونٹ ڈائریکشن کو یقینی بنائیں تاکہ ٹائم / ٹائم زون صحیح سے نظر آئے */
+    text-align: left; 
+}
+
+.result-box {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px dashed #ddd;
+    text-align: center;
+}
+
+.result-text {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e53935; /* سرخ رنگ نتائج کو نمایاں کرنے کے لیے */
+    margin-top: 15px;
+}
+.cookie-banner {
+    position: fixed; /* یہ اس کو سکرین پر فکس کرتا ہے */
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    background-color: #333; 
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
+    z-index: 10000; /* یہ یقینی بناتا ہے کہ یہ ہر چیز کے اوپر رہے */
+    text-align: right;
+    direction: rtl; 
+}
+
+/* ... باقی CSS کوڈ ... */
+/* ---------------------------------------------------- */
+/* Search Engine Styling                                */
+/* ---------------------------------------------------- */
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-grow: 1; /* تاکہ ہیڈر میں درمیان میں جگہ لے */
+    max-width: 400px;
+    margin: 0 20px;
+}
+
+#site-search {
+    width: 100%;
+    padding: 10px 40px 10px 15px; /* اندرونی پیڈنگ، آئیکن کے لیے جگہ چھوڑیں */
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    background-color: #f4f4f4; /* ہلکا پس منظر */
+    outline: none;
+    transition: background-color 0.3s;
+}
+
+#site-search:focus {
+    background-color: white;
+    box-shadow: 0 0 0 2px #ff9800;
+}
+
+.search-icon {
+    position: absolute;
+    right: 15px; /* دائیں طرف آئیکن لگائیں */
+    color: #004d40;
+    font-size: 16px;
+    pointer-events: none; /* آئیکن پر کلک کو روکیں تاکہ ان پٹ کام کرے */
+}
+
+/* Search Results Dropdown */
+.search-results {
+    position: absolute;
+    top: 100%; /* ان پٹ فیلڈ کے نیچے شروع کریں */
+    left: 0;
+    right: 0;
+    max-height: 300px;
+    overflow-y: auto;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    padding: 5px 0;
+}
+
+.search-results a {
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+    font-size: 14px;
+    text-align: right;
+    transition: background-color 0.2s;
+}
+
+.search-results a:hover {
+    background-color: #f0f0f0;
+}
+
+.search-category {
+    font-weight: bold;
+    color: #e53935; /* سرخ رنگ کیٹیگری کے لیے */
+    margin-top: 5px;
+    padding: 5px 15px;
+    border-bottom: 1px dashed #eee;
+}
+
+/* Responsive adjustment for Mobile (Header media query میں شامل کریں) */
+@media (max-width: 900px) {
+    .search-container {
+        width: 90%;
+        margin: 10px auto;
+        max-width: 100%;
+        order: 3; /* موبائل پر نیچے لے جائیں */
+    }
+}
