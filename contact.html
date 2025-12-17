@@ -1,169 +1,451 @@
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
-    <title>رابطہ اور ٹرائل کلاس - نور البُرہان اکیڈمی</title>
-    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>رابطہ کریں اور مفت ٹرائل بُک کریں - نور البُرہان اکیڈمی</title>
     <meta name="description" content="آج ہی نور البُرہان اکیڈمی سے رابطہ کریں اور ایک مفت آن لائن ٹرائل کلاس بُک کریں۔ واٹس ایپ، ای میل، یا فارم کے ذریعے رابطہ کریں۔">
     <meta name="keywords" content="مفت ٹرائل کلاس، رابطہ نمبر، واٹس ایپ رابطہ، آن لائن ٹرائل بُک کریں">
-    </head>
     
     <link rel="stylesheet" href="styles.css"> 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <style>
+        .english-content {
+            display: none; /* By default, hide English content */
+        }
+        /* When 'english-mode' is active, reverse the display and direction */
+        .english-mode * {
+            direction: ltr !important;
+            text-align: left !important;
+        }
+        .english-mode .urdu-content {
+            display: none !important;
+        }
+        .english-mode .english-content {
+            display: block !important;
+            text-align: left !important;
+        }
+        /* Special handling for list items and links (inline elements) */
+        .english-mode li .english-content, 
+        .english-mode a .english-content,
+        .english-mode span.english-content {
+            display: inline !important;
+        }
+        .english-mode .faq-question {
+             text-align: left !important;
+        }
+    </style>
 </head>
 <body class="urdu-mode">
-    <header class="main-header">
-        <header class="main-header">
-    <div class="logo"><img src="logo.png" alt="نور البُرہان اکیڈمی" loading="lazy"></div>
     
-    <div class="search-container">
-        <input type="text" id="site-search" placeholder="اساتذہ، کورسز یا FAQs تلاش کریں..." dir="rtl">
-        <i class="fas fa-search search-icon"></i>
-        <div id="search-results" class="search-results" style="display: none;"></div>
-    </div>
-    
-    <nav class="nav-links">
-    </nav>
-    <div class="menu-icon"><i class="fas fa-bars"></i></div>
-</header>
-        <div class="logo"><a href="index.html"><img src="logo.png" alt="لوگو" class="academy-logo"></a></div>
-        <button class="menu-toggle" id="menu-toggle">☰</button>
+    <header class="main-header" id="main-header-fixed">
+        <div class="logo">
+            <a href="index.html" class="academy-logo">
+                 <span class="urdu-content">نور البُرہان اکیڈمی</span>
+                 <span class="english-content">NOOR UL BURHAN ACADEMY</span>
+            </a>
+        </div>
+        
+            <!-- <button class="menu-toggle" id="menu-toggle">☰</button> -->
         <button class="lang-toggle-btn" id="lang-toggle-btn">English / اردو</button>
+<div class="search-container">
+    <input type="text" id="site-search" placeholder="تلاش کریں..." dir="rtl">
+    <i class="fas fa-search search-icon"></i>
+    <div id="search-results" class="search-results" style="display: none;"></div>
+</div>
+        
+    
+        
         <nav class="main-nav" id="main-nav">
             <ul>
-                <li><a href="index.html">ہوم</a></li>
-                <li><a href="courses.html">کورسز</a></li>
-                <li><a href="teachers.html">اساتذہ</a></li>
-                <li><a href="pricing.html">فیس پلانز</a></li>
-                <li><a href="about.html">ہمارے بارے میں</a></li>
-                <li class="active"><a href="contact.html">رابطہ</a></li>
+                <li><a href="index.html" class="urdu-content">ہوم</a><a href="index.html" class="english-content">Home</a></li>
+                <li><a href="courses.html" class="urdu-content">کورسز</a><a href="courses.html" class="english-content">Courses</a></li>
+                <li><a href="teachers.html" class="urdu-content">اساتذہ</a><a href="teachers.html" class="english-content">Teachers</a></li>
+                <li><a href="pricing.html" class="urdu-content">فیس پلانز</a><a href="pricing.html" class="english-content">Pricing Plans</a></li>
+                <li><a href="about.html" class="urdu-content">ہمارے بارے میں</a><a href="about.html" class="english-content">About Us</a></li>
+                <li class="active"><a href="contact.html" class="urdu-content">رابطہ</a><a href="contact.html" class="english-content">Contact</a></li>
+                <li><a href="privacy.html" class="urdu-content">پرائیویسی</a><a href="privacy.html" class="english-content">Privacy</a></li>
             </ul>
         </nav>
-        <a href="contact.html" class="trial-btn">فری ٹرائل بُک کریں</a>
+        <a href="contact.html" class="trial-btn urdu-content">فری ٹرائل بُک کریں</a>
+        <a href="contact.html" class="trial-btn english-content">Book a Free Trial</a>
     </header>
 
     <section class="page-banner">
-        <h2>فری ٹرائل کلاس اور رجسٹریشن</h2>
-        <p>اپنی پہلی مفت کلاس بک کریں، ہم جلد ہی آپ سے رابطہ کریں گے۔</p>
+        <h2 class="urdu-content">فری ٹرائل کلاس اور رجسٹریشن</h2>
+        <h2 class="english-content">Free Trial Class & Registration</h2>
+        <p class="urdu-content">اپنی پہلی مفت کلاس بک کریں، ہم جلد ہی آپ سے رابطہ کریں گے۔</p>
+        <p class="english-content">Book your first free class; we will contact you shortly.</p>
     </section>
 
     <section id="full-contact" class="contact-section full-detail-section">
         <div class="contact-container" style="max-width: 900px; margin: 0 auto;">
             
-            <form action="submit_form.php" method="POST" class="contact-form">
-                <div class="form-group"><label for="name">آپ کا پورا نام</label><input type="text" id="name" name="full_name" required></div>
-                <div class="form-group"><label for="country">ملک</label><input type="text" id="country" name="country" required></div>
-                <div class="form-group"><label for="whatsapp">واٹس ایپ نمبر (ملکی کوڈ کے ساتھ)</label><input type="tel" id="whatsapp" name="whatsapp_number" required></div>
+            <form action="https://formspree.io/f/xyzrawkr" method="POST" class="contact-form">
+                
                 <div class="form-group">
-                    <label for="course">منتخب کورس</label>
+                    <label for="name" class="urdu-content">آپ کا پورا نام</label>
+                    <label for="name" class="english-content">Your Full Name</label>
+                    <input type="text" id="name" name="full_name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="country" class="urdu-content">ملک</label>
+                    <label for="country" class="english-content">Country</label>
+                    <input type="text" id="country" name="country" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="whatsapp" class="urdu-content">واٹس ایپ نمبر (ملکی کوڈ کے ساتھ)</label>
+                    <label for="whatsapp" class="english-content">WhatsApp Number (with Country Code)</label>
+                    <input type="tel" id="whatsapp" name="whatsapp_number" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course" class="urdu-content">منتخب کورس</label>
+                    <label for="course" class="english-content">Selected Course</label>
                     <select id="course" name="selected_course" required>
-                        <option value="" disabled selected>کورس منتخب کریں</option>
-                        <option value="qaida">نورانی قاعدہ</option>
-                        <option value="nazira">ناظرہ (تجوید کے ساتھ)</option>
-                        <option value="hifz">حفظ قرآن</option>
-                        <option value="tafseer">ترجمہ و تفسیر</option>
+                        <option value="" disabled selected class="urdu-content">کورس منتخب کریں</option>
+                        <option value="" disabled selected class="english-content">Select Course</option>
+                        
+                        <option value="qaida" class="urdu-content">نورانی قاعدہ</option>
+                        <option value="qaida" class="english-content">Noorani Qaida</option>
+                        
+                        <option value="nazira" class="urdu-content">ناظرہ (تجوید کے ساتھ)</option>
+                        <option value="nazira" class="english-content">Nazra (with Tajweed)</option>
+                        
+                        <option value="hifz" class="urdu-content">حفظ قرآن</option>
+                        <option value="hifz" class="english-content">Hifz-e-Quran</option>
+                        
+                        <option value="tafseer" class="urdu-content">ترجمہ و تفسیر</option>
+                        <option value="tafseer" class="english-content">Translation & Tafseer</option>
                     </select>
                 </div>
-                <div class="form-group"><label for="message">کوئی اضافی پیغام (اختیاری)</label><textarea id="message" name="extra_message" rows="4"></textarea></div>
-                <button type="submit" class="submit-btn">فری ٹرائل بُک کریں!</button>
-            </form>
-
+                <div class="form-group">
+    <label for="preferred-time" class="urdu-content">پسندیدہ وقت (پاکستانی وقت کے مطابق)</label>
+    <label for="preferred-time" class="english-content">Preferred Time (According to PKT)</label>
+    <select id="preferred-time" name="preferred_time" required>
+        <option value="" disabled selected class="urdu-content">وقت کا انتخاب کریں</option>
+        <option value="" disabled selected class="english-content">Select Time Slot</option>
+        
+        <option value="morning" class="urdu-content">صبح (08:00 AM - 12:00 PM)</option>
+        <option value="morning" class="english-content">Morning (08:00 AM - 12:00 PM)</option>
+        
+        <option value="afternoon" class="urdu-content">دوپہر (12:00 PM - 04:00 PM)</option>
+        <option value="afternoon" class="english-content">Afternoon (12:00 PM - 04:00 PM)</option>
+        
+        <option value="evening" class="urdu-content">شام / رات (04:00 PM - 11:00 PM)</option>
+        <option value="evening" class="english-content">Evening / Night (04:00 PM - 11:00 PM)</option>
+    </select>
+</div>
+                
+                <div class="form-group">
+                    <label for="message" class="urdu-content">کوئی اضافی پیغام (اختیاری)</label>
+                    <label for="message" class="english-content">Any Additional Message (Optional)</label>
+                    <textarea id="message" name="extra_message" rows="4"></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn urdu-content">فری ٹرائل بُک کریں!</button>
+                <button type="submit" class="submit-btn english-content">Book a Free Trial!</button>
+                
+            </form> 
             <div id="form-message" class="form-message" style="display:none;"></div>
-
-        </form>
-        <div id="form-message" class="form-message" style="display:none;"></div>
-
-        <div class="contact-info">
-
+            
             <div class="contact-info">
-                <h4>براہ راست رابطہ</h4>
-                <p><strong>واٹس ایپ:</strong> <a href="tel:+923xxxxxxxxx">+92 3XX XXX XXXX</a></p>
-                <p><strong>ای میل:</strong> <a href="mailto:info@noor-ul-burhan.com">noorulburhanacademy@gmail.com</a></p>
-                <p class="timing-note">ہماری سپورٹ ٹیم 24/7 دستیاب ہے۔</p>
+                <h4 class="urdu-content">براہ راست رابطہ</h4>
+                <h4 class="english-content">Direct Contact</h4>
+                
+                <p class="urdu-content"><strong>واٹس ایپ:</strong> <a href="tel:+923128267197">+92 31282671197</a></p>
+                <p class="english-content"><strong>WhatsApp:</strong> <a href="tel:+923128267197">+92 31282671197</a></p>
+                
+                <p class="urdu-content"><strong>ای میل:</strong> <a href="mailto:info@noor-ul-burhan.com">noorulburhanacademy@gmail.com</a></p>
+                <p class="english-content"><strong>Email:</strong> <a href="mailto:info@noor-ul-burhan.com">noorulburhanacademy@gmail.com</a></p>
+                
+                <p class="timing-note urdu-content">ہماری سپورٹ ٹیم 24/7 دستیاب ہے۔</p>
+                <p class="timing-note english-content">Our support team is available 24/7.</p>
             </div>
         </div>
     </section>
-<section id="faq" class="faq-section">
-        <h3>عام سوالات (FAQ)</h3>
-        <p class="section-description">ہماری کلاسز، فیس اور نظام کے بارے میں صارفین کے اکثر پوچھے جانے والے سوالات اور جوابات۔</p>
+
+    <section id="faq" class="faq-section">
+        <h3 class="urdu-content">عام سوالات (FAQ)</h3>
+        <h3 class="english-content">Frequently Asked Questions (FAQ)</h3>
+        
+        <p class="section-description urdu-content">ہماری کلاسز، فیس اور نظام کے بارے میں صارفین کے اکثر پوچھے جانے والے سوالات اور جوابات۔</p>
+        <p class="section-description english-content">Answers to frequently asked questions about our classes, fees, and system.</p>
         
         <div class="faq-container">
+            
             <div class="faq-item">
                 <button class="faq-question">
-                    کلاس کا دورانیہ کتنا ہوتا ہے؟ <i class="fas fa-chevron-down"></i>
+                    <span class="urdu-content">کلاس کا دورانیہ کتنا ہوتا ہے؟</span>
+                    <span class="english-content">What is the duration of a class?</span>
+                    <i class="fas fa-chevron-down"></i>
                 </button>
                 <div class="faq-answer">
-                    <p>عمومی طور پر ایک کلاس کا دورانیہ 30 سے 45 منٹ ہوتا ہے، جو کہ طالب علم کے منتخب کردہ پیکیج (4، 5، یا 6 دن فی ہفتہ) پر منحصر ہوتا ہے۔</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    میں فیس کیسے ادا کر سکتا/سکتی ہوں؟ <i class="fas fa-chevron-down"></i>
-                </button>
-                <div class="faq-answer">
-                    <p>آپ فیس بینک ٹرانسفر، پے پال (PayPal)، یا ویسٹرن یونین کے ذریعے ادا کر سکتے ہیں۔ ادائیگی کے تفصیلی طریقے رجسٹریشن کے وقت فراہم کیے جائیں گے۔</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    کیا آپ کے پاس خواتین استانی (Teacher) موجود ہیں؟ <i class="fas fa-chevron-down"></i>
-                </button>
-                <div class="faq-answer">
-                    <p>جی ہاں، ہمارے پاس مستند اور تجربہ کار خواتین استانیوں کا ایک مکمل عملہ موجود ہے جو بچیوں اور خواتین کو پڑھاتی ہیں۔ آپ فری ٹرائل فارم میں اس کی درخواست دے سکتے ہیں۔</p>
-                </div>
-            </div>
-
-             <div class="faq-item">
-                <button class="faq-question">
-                    اگر میں کلاس میں غیر حاضر رہوں تو کیا ہوگا؟ <i class="fas fa-chevron-down"></i>
-                </button>
-                <div class="faq-answer">
-                    <p>اگر آپ ہمیں پیشگی اطلاع دیں تو آپ کی کلاس کو دوسرے وقت میں دوبارہ شیڈول کیا جا سکتا ہے۔ ہم لچکدار وقت کو سپورٹ کرتے ہیں۔</p>
+                    <p class="urdu-content">عمومی طور پر ایک کلاس کا دورانیہ 30 سے 45 منٹ ہوتا ہے، جو کہ طالب علم کے منتخب کردہ پیکیج پر منحصر ہوتا ہے۔</p>
+                    <p class="english-content">Generally, the duration of one class is 30 to 45 minutes, depending on the package selected by the student.</p>
                 </div>
             </div>
             
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="urdu-content">میں فیس کیسے ادا کر سکتا/سکتی ہوں؟</span>
+                    <span class="english-content">How can I pay the fees?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p class="urdu-content">آپ فیس بینک ٹرانسفر، پے پال (PayPal)، یا ویسٹرن یونین کے ذریعے ادا کر سکتے ہیں۔</p>
+                    <p class="english-content">You can pay the fees via bank transfer, PayPal, or Western Union.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="urdu-content">کیا آپ کے پاس خواتین استانی (Teacher) موجود ہیں؟</span>
+                    <span class="english-content">Do you have female teachers (Ustadhas)?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p class="urdu-content">جی ہاں، ہمارے پاس مستند اور تجربہ کار خواتین استانیوں کا ایک مکمل عملہ موجود ہے جو بچیوں اور خواتین کو پڑھاتی ہیں۔</p>
+                    <p class="english-content">Yes, we have a complete staff of certified and experienced female teachers who teach girls and women.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span class="urdu-content">اگر میں کلاس میں غیر حاضر رہوں تو کیا ہوگا؟</span>
+                    <span class="english-content">What happens if I miss a class?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p class="urdu-content">اگر آپ ہمیں پیشگی اطلاع دیں تو آپ کی کلاس کو دوسرے وقت میں دوبارہ شیڈول کیا جا سکتا ہے۔</p>
+                    <p class="english-content">If you notify us in advance, your class can be rescheduled for another time.</p>
+                </div>
+            </div>
         </div>
         
         <div class="cta-section">
-            <p>اگر آپ کا سوال اوپر موجود نہیں ہے، تو آپ براہ راست ہم سے رابطہ کر سکتے ہیں۔</p>
-            <a href="#full-contact" class="cta-button">رابطہ فارم پر جائیں</a>
+            <p class="urdu-content">اگر آپ کا سوال اوپر موجود نہیں ہے، تو آپ براہ راست ہم سے رابطہ کر سکتے ہیں۔</p>
+            <p class="english-content">If your question is not listed above, you can contact us directly.</p>
+            <a href="#full-contact" class="cta-button urdu-content">رابطہ فارم پر جائیں</a>
+            <a href="#full-contact" class="cta-button english-content">Go to Contact Form</a>
         </div>
     </section>
 
-    <footer>
-        <p>&copy; 2024 نور البُرہان اکیڈمی۔ تمام حقوق محفوظ ہیں۔</p>
-        <div class="social-links">
-            <a href="#">فیس بک</a> | <a href="#">واٹس ایپ</a>
+    <footer class="main-footer">
+        <p class="urdu-content">&copy; 2024 نور البُرہان اکیڈمی۔ تمام حقوق محفوظ ہیں۔</p>
+        <p class="english-content">&copy; 2024 Noor Ul Burhan Academy. All rights reserved.</p>
+        
+        <div class="footer-links">
+            <a href="index.html" class="urdu-content">ہوم</a>
+            <a href="index.html" class="english-content">Home</a>
+            | 
+            <a href="about.html" class="urdu-content">ہمارے بارے میں</a>
+            <a href="about.html" class="english-content">About Us</a>
+            | 
+            <a href="contact.html" class="urdu-content">رابطہ</a>
+            <a href="contact.html" class="english-content">Contact</a>
+            | 
+            <a href="privacy.html" style="font-weight: bold; color: #ff9800;" class="urdu-content">پرائیویسی پالیسی</a> 
+            <a href="privacy.html" style="font-weight: bold; color: #ff9800;" class="english-content">Privacy Policy</a> 
         </div>
-        <a href="https://wa.me/923XXXXXXXXX" target="_blank" class="whatsapp-float">
-    <i class="fab fa-whatsapp"></i>
-</a>
-<a href="contact.html#faq" class="faq-float" title="اکثر پوچھے گئے سوالات">
-    <i class="fas fa-question-circle"></i>
-</a>
-
-<footer class="main-footer">
-    <div class="footer-links">
-        <a href="index.html">ہوم</a> | 
-        <a href="about.html">ہمارے بارے میں</a> | 
-        <a href="contact.html">رابطہ</a> | 
-        <a href="privacy.html" style="font-weight: bold; color: #ff9800;">پرائیویسی پالیسی</a> 
-    </div>
+        
+        <div class="social-links">
+            <a href="#" class="urdu-content">فیس بک</a>
+            <a href="#" class="english-content">Facebook</a>
+            | 
+            <a href="#" class="urdu-content">واٹس ایپ</a>
+            <a href="#" class="english-content">WhatsApp</a>
+        </div>
+        
+        <a href="https://wa.me/9231282671197" target="_blank" class="whatsapp-float">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="contact.html#faq" class="faq-float" title="اکثر پوچھے گئے سوالات">
+            <i class="fas fa-question-circle"></i>
+        </a>
     </footer>
-    </footer>
+    
     <div id="cookie-banner" class="cookie-banner" style="display:none;">
         <p>
-            ہم آپ کے تجربے کو بہتر بنانے کے لیے کوکیز کا استعمال کرتے ہیں۔ ہماری خدمات جاری رکھنے کے لیے براہ کرم ہماری 
-            <a href="privacy.html" class="cookie-link">پرائیویسی پالیسی</a> 
-            ملاحظہ فرمائیں۔
+            <span class="urdu-content">ہم آپ کے تجربے کو بہتر بنانے کے لیے کوکیز کا استعمال کرتے ہیں۔ ہماری خدمات جاری رکھنے کے لیے براہ کرم ہماری <a href="privacy.html" class="cookie-link">پرائیویسی پالیسی</a> ملاحظہ فرمائیں۔</span>
+            <span class="english-content">We use cookies to enhance your experience. Please view our <a href="privacy.html" class="cookie-link">Privacy Policy</a> to continue using our services.</span>
         </p>
-        <button id="accept-cookies" class="cookie-accept-btn">میں متفق ہوں</button>
+        <button id="accept-cookies" class="cookie-accept-btn urdu-content">میں متفق ہوں</button>
+        <button id="accept-cookies-en" class="cookie-accept-btn english-content">I Agree</button>
     </div>
     
-    </body>
-    <script src="script.js"></script> 
+    <script>
+        // === 1. زبان ٹوگل فنکشن (Language Toggle Function) ===
+        const langToggleBtn = document.getElementById('lang-toggle-btn');
+        const body = document.body;
+
+        function updateContent(isEnglish) {
+            const urduElements = document.querySelectorAll('.urdu-content');
+            const englishElements = document.querySelectorAll('.english-content');
+
+            urduElements.forEach(el => {
+                // Determine display type based on tag name (to handle block vs inline)
+                el.style.display = isEnglish ? 'none' : el.tagName === 'LI' || el.tagName === 'A' || el.tagName === 'SPAN' || el.tagName === 'STRONG' ? 'inline' : 'block';
+            });
+            englishElements.forEach(el => {
+                el.style.display = isEnglish ? (el.tagName === 'LI' || el.tagName === 'A' || el.tagName === 'SPAN' || el.tagName === 'STRONG' ? 'inline' : 'block') : 'none';
+            });
+            
+            // Special handling for search bar visibility
+            const searchUrdu = document.getElementById('site-search');
+            const searchEnglish = document.getElementById('site-search-en');
+            if(searchUrdu) searchUrdu.style.display = isEnglish ? 'none' : 'block';
+            if(searchEnglish) searchEnglish.style.display = isEnglish ? 'block' : 'none';
+
+            // Special handling for form select options
+            const courseSelect = document.getElementById('course');
+            if (courseSelect) {
+                const options = courseSelect.querySelectorAll('option');
+                options.forEach(option => {
+                    const value = option.value;
+                    if (value !== '') { // Skip the disabled selection option
+                        const urduText = option.querySelector('.urdu-content');
+                        const englishText = option.querySelector('.english-content');
+
+                        // If the option has dual content spans (like we implemented)
+                        if (urduText && englishText) {
+                            if (isEnglish) {
+                                option.textContent = englishText.textContent;
+                            } else {
+                                option.textContent = urduText.textContent;
+                            }
+                        } else {
+                            // Fallback for options without dual spans (using its original content/value)
+                            // Note: We need to set the text content correctly for the select box.
+                            // Since standard <option> tags don't nest elements well, 
+                            // we must ensure the HTML above uses direct text content for proper display.
+                            // We are relying on the HTML structure fix done above for the select box.
+                        }
+                    }
+                });
+            }
+        }
+
+        function toggleLanguage() {
+            body.classList.toggle('english-mode');
+            const isEnglish = body.classList.contains('english-mode');
+            
+            // 1. Language State
+            if (isEnglish) {
+                localStorage.setItem('language', 'english');
+                langToggleBtn.textContent = 'اردو / Urdu';
+                document.documentElement.setAttribute('lang', 'en'); 
+                document.documentElement.setAttribute('dir', 'ltr');
+            } else {
+                localStorage.setItem('language', 'urdu');
+                langToggleBtn.textContent = 'English / اردو';
+                document.documentElement.setAttribute('lang', 'ur'); 
+                document.documentElement.setAttribute('dir', 'rtl'); 
+            }
+            
+            // 2. Content Switching
+            updateContent(isEnglish);
+        }
+        
+        if (langToggleBtn) {
+            langToggleBtn.addEventListener('click', toggleLanguage);
+        }
+
+        // پیج لوڈ ہونے پر پچھلی سیٹنگز اپلائی کریں
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('language');
+            const isEnglish = (savedLang === 'english');
+
+            if (isEnglish) {
+                // If English is saved, apply classes and update attributes immediately
+                body.classList.add('english-mode');
+                if (langToggleBtn) {
+                    langToggleBtn.textContent = 'اردو / Urdu';
+                }
+                document.documentElement.setAttribute('lang', 'en');
+                document.documentElement.setAttribute('dir', 'ltr');
+            } else {
+                 if (langToggleBtn) {
+                    langToggleBtn.textContent = 'English / اردو';
+                }
+            }
+            
+            // Apply initial content state based on saved language
+            updateContent(isEnglish);
+            
+            // کوکی بینر کو انیشیئلائز کریں
+            setupCookieBanner();
+            // FAQ کو انیشیئلائز کریں
+            setupFaqToggle();
+        });
+
+        // === 2. کوکی بینر فنکشن (Cookie Banner Function) ===
+        function setupCookieBanner() {
+            const cookieBanner = document.getElementById('cookie-banner');
+            const acceptBtnUrdu = document.getElementById('accept-cookies');
+            const acceptBtnEnglish = document.getElementById('accept-cookies-en');
+
+            if (localStorage.getItem('cookiesAccepted') === 'true') {
+                return;
+            }
+
+            if (cookieBanner) {
+                 cookieBanner.style.display = 'flex';
+            }
+
+            const acceptCookie = () => {
+                localStorage.setItem('cookiesAccepted', 'true');
+                if (cookieBanner) {
+                    cookieBanner.style.display = 'none';
+                }
+            };
+            
+            if (acceptBtnUrdu) acceptBtnUrdu.addEventListener('click', acceptCookie);
+            if (acceptBtnEnglish) acceptBtnEnglish.addEventListener('click', acceptCookie);
+        }
+
+        // === 3. FAQ ٹوگل فنکشن ===
+        function setupFaqToggle() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                const answer = item.querySelector('.faq-answer');
+                
+                // Initially hide all answers
+                if(answer) {
+                    answer.style.display = 'none';
+                    answer.style.maxHeight = '0';
+                    answer.style.overflow = 'hidden';
+                    answer.style.transition = 'max-height 0.3s ease-out';
+                }
+
+                if (question) {
+                    question.addEventListener('click', () => {
+                        const icon = question.querySelector('.fas');
+
+                        if (answer.style.maxHeight !== '0px' && answer.style.maxHeight !== '') {
+                             // Collapse the answer
+                            answer.style.maxHeight = '0';
+                            setTimeout(() => { answer.style.display = 'none'; }, 300); // Wait for transition
+                            icon.classList.remove('fa-chevron-up');
+                            icon.classList.add('fa-chevron-down');
+                        } else {
+                            // Expand the answer
+                            answer.style.display = 'block';
+                            answer.style.maxHeight = answer.scrollHeight + "px"; // Set to scroll height for smooth transition
+                            icon.classList.remove('fa-chevron-down');
+                            icon.classList.add('fa-chevron-up');
+                        }
+                    });
+                }
+            });
+        }
+        
+    </script>
     
 </body>
 </html>

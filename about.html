@@ -1,103 +1,264 @@
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
-    <title>ہمارے بارے میں - نور البُرہان اکیڈمی</title>
-    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>نور البُرہان اکیڈمی کے بارے میں</title>
     <meta name="description" content="نور البُرہان اکیڈمی کا مشن اور وژن جانیں۔ ہمارا طریقہ تدریس، عالمی رسائی، اور ہماری کامیابی کی کہانیاں۔">
     <meta name="keywords" content="اکیڈمی کا مشن، ہماری کامیابی، آن لائن تدریسی طریقہ، قرآن اکیڈمی کا تعارف">
-    </head>
     
     <link rel="stylesheet" href="styles.css"> 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <style>
+        .english-content {
+            display: none; /* By default, hide English content */
+        }
+        /* When 'english-mode' is active, reverse the display and direction */
+        .english-mode * {
+            direction: ltr !important;
+            text-align: left !important;
+        }
+        .english-mode .urdu-content {
+            display: none !important;
+        }
+        .english-mode .english-content {
+            display: block !important;
+            text-align: left !important;
+        }
+        /* Special handling for list items and links (inline elements) */
+        .english-mode li .english-content, 
+        .english-mode a .english-content,
+        .english-mode span.english-content {
+            display: inline !important;
+        }
+    </style>
 </head>
 <body class="urdu-mode">
-    <header class="main-header">
-        <header class="main-header">
-    <div class="logo"><img src="logo.png" alt="نور البُرہان اکیڈمی" loading="lazy"></div>
     
-    <div class="search-container">
-        <input type="text" id="site-search" placeholder="اساتذہ، کورسز یا FAQs تلاش کریں..." dir="rtl">
-        <i class="fas fa-search search-icon"></i>
-        <div id="search-results" class="search-results" style="display: none;"></div>
-    </div>
-    
-    <nav class="nav-links">
-    </nav>
-    <div class="menu-icon"><i class="fas fa-bars"></i></div>
-</header>
-        <div class="logo"><a href="index.html"><img src="logo.png" alt="لوگو" class="academy-logo"></a></div>
-        <button class="menu-toggle" id="menu-toggle">☰</button>
+    <header class="main-header" id="main-header-fixed">
+        
+        <div class="logo">
+            <a href="index.html" class="academy-logo">
+                 <span class="urdu-content">نور البُرہان اکیڈمی</span>
+                 <span class="english-content">NOOR UL BURHAN ACADEMY</span>
+            </a>
+        </div>
+        
+             <!-- <button class="menu-toggle" id="menu-toggle">☰</button> -->
         <button class="lang-toggle-btn" id="lang-toggle-btn">English / اردو</button>
+        
+<div class="search-container">
+    <input type="text" id="site-search" placeholder="تلاش کریں..." dir="rtl">
+    <i class="fas fa-search search-icon"></i>
+    <div id="search-results" class="search-results" style="display: none;"></div>
+</div>
+        
+   
         <nav class="main-nav" id="main-nav">
             <ul>
-                <li><a href="index.html">ہوم</a></li>
-                <li><a href="courses.html">کورسز</a></li>
-                <li><a href="teachers.html">اساتذہ</a></li>
-                <li><a href="pricing.html">فیس پلانز</a></li>
-                <li class="active"><a href="about.html">ہمارے بارے میں</a></li>
-                <li><a href="contact.html">رابطہ</a></li>
+                <li><a href="index.html" class="urdu-content">ہوم</a><a href="index.html" class="english-content">Home</a></li>
+                <li><a href="courses.html" class="urdu-content">کورسز</a><a href="courses.html" class="english-content">Courses</a></li>
+                <li><a href="teachers.html" class="urdu-content">اساتذہ</a><a href="teachers.html" class="english-content">Teachers</a></li>
+                <li><a href="pricing.html" class="urdu-content">فیس پلانز</a><a href="pricing.html" class="english-content">Pricing Plans</a></li>
+                <li class="active"><a href="about.html" class="urdu-content">ہمارے بارے میں</a><a href="about.html" class="english-content">About Us</a></li>
+                <li><a href="contact.html" class="urdu-content">رابطہ</a><a href="contact.html" class="english-content">Contact</a></li>
+                <li><a href="privacy.html" class="urdu-content">پرائیویسی</a><a href="privacy.html" class="english-content">Privacy</a></li>
             </ul>
         </nav>
-        <a href="contact.html" class="trial-btn">فری ٹرائل بُک کریں</a>
+        <a href="contact.html" class="trial-btn urdu-content">فری ٹرائل بُک کریں</a>
+        <a href="contact.html" class="trial-btn english-content">Book a Free Trial</a>
     </header>
 
     <section class="page-banner">
-        <h2>نور البُرہان کا وژن اور مشن</h2>
-        <p>ہمارا مقصد دنیا بھر کے مسلمانوں کو آسانی سے قرآن کی مستند تعلیم فراہم کرنا ہے۔</p>
+        <h2 class="urdu-content">نور البُرہان کا وژن اور مشن</h2>
+        <h2 class="english-content">Noor Ul Burhan's Vision & Mission</h2>
+        <p class="urdu-content">ہمارا مقصد دنیا بھر کے مسلمانوں کو آسانی سے قرآن کی مستند تعلیم فراہم کرنا ہے۔</p>
+        <p class="english-content">Our goal is to easily provide authentic Quranic education to Muslims worldwide.</p>
     </section>
 
     <section id="full-about" class="about-section full-detail-section">
         <div class="about-content-container">
             <div class="about-text">
-                <p>نور البُرہان اکیڈمی کا قیام اس نیک مقصد کے تحت کیا گیا تھا کہ دنیا کے ہر کونے میں موجود مسلمانوں کو قرآن مجید کی تعلیم با آسانی مہیا کی جائے۔ ہم سمجھتے ہیں کہ قرآن سیکھنا ہر مسلمان کا بنیادی حق ہے، اور فاصلے اب اس راستے میں رکاوٹ نہیں بن سکتے۔</p>
-                <h4>ہمارے بنیادی مقاصد:</h4>
+                <p class="urdu-content">نور البُرہان اکیڈمی کا قیام اس نیک مقصد کے تحت کیا گیا تھا کہ دنیا کے ہر کونے میں موجود مسلمانوں کو قرآن مجید کی تعلیم با آسانی مہیا کی جائے۔ ہم سمجھتے ہیں کہ قرآن سیکھنا ہر مسلمان کا بنیادی حق ہے، اور فاصلے اب اس راستے میں رکاوٹ نہیں بن سکتے۔</p>
+                <p class="english-content">Noor Ul Burhan Academy was established with the noble purpose of providing easy access to the education of the Holy Quran for Muslims in every corner of the world. We believe that learning the Quran is the fundamental right of every Muslim, and distances can no longer be a barrier on this path.</p>
+                
+                <h4 class="urdu-content">ہمارے بنیادی مقاصد:</h4>
+                <h4 class="english-content">Our Core Objectives:</h4>
+                
                 <ul class="mission-list">
-                    <li><i class="fas fa-bullseye"></i> **معیار:** مستند قراء اور قاریات کے ذریعے بہترین تعلیمی معیار کو یقینی بنانا۔</li>
-                    <li><i class="fas fa-lock"></i> **آسانی:** بچوں، بڑوں، اور خواتین کے لیے گھر کی محفوظ فضاء میں لچکدار وقت پر کلاسیں فراہم کرنا۔</li>
-                    <li><i class="fas fa-handshake"></i> **ون-ٹو-ون:** ہر طالب علم پر مکمل انفرادی توجہ دینا تاکہ تجوید اور تلفظ میں کوئی کمی نہ رہے۔</li>
+                    <li>
+                        <i class="fas fa-bullseye"></i> 
+                        <strong class="urdu-content">معیار:</strong> <span class="urdu-content">مستند قراء اور قاریات کے ذریعے بہترین تعلیمی معیار کو یقینی بنانا۔</span>
+                        <strong class="english-content">Quality:</strong> <span class="english-content">Ensuring the highest educational standard through certified male and female Qaris (Reciters).</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-lock"></i> 
+                        <strong class="urdu-content">آسانی:</strong> <span class="urdu-content">بچوں، بڑوں، اور خواتین کے لیے گھر کی محفوظ فضاء میں لچکدار وقت پر کلاسیں فراہم کرنا۔</span>
+                        <strong class="english-content">Accessibility:</strong> <span class="english-content">Providing flexible-timing classes in the safe environment of home for children, adults, and women.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-handshake"></i> 
+                        <strong class="urdu-content">ون-ٹو-ون:</strong> <span class="urdu-content">ہر طالب علم پر مکمل انفرادی توجہ دینا تاکہ تجوید اور تلفظ میں کوئی کمی نہ رہے۔</span>
+                        <strong class="english-content">One-to-One:</strong> <span class="english-content">Providing complete individual attention to every student so that there is no deficiency in Tajweed and pronunciation.</span>
+                    </li>
                 </ul>
-                <p>ہماری کوشش ہے کہ ہم صرف قرآن پڑھائیں نہیں، بلکہ اس کی محبت اور سمجھ بھی ہر طالب علم کے دل میں پیدا کریں۔</p>
+                <p class="urdu-content">ہماری کوشش ہے کہ ہم صرف قرآن پڑھائیں نہیں، بلکہ اس کی محبت اور سمجھ بھی ہر طالب علم کے دل میں پیدا کریں۔</p>
+                <p class="english-content">Our effort is not just to teach the Quran, but also to instill its love and understanding in the heart of every student.</p>
             </div>
             <div class="about-image">
-                <img src="about_vision.jpg" alt="قرآن پڑھاتے ہوئے" class="responsive-img">
-            </div>
+                <img src="Ijazah.jpg" alt="A teacher teaching Quran online" class="responsive-img urdu-content">
+                <img src="Ijazah.jpg" alt="A teacher teaching Quran online" class="responsive-img english-content">
+                </div>
         </div>
-        <a href="contact.html" class="cta-button" style="margin-top: 30px;">فری ٹرائل بُک کریں</a>
+        <a href="contact.html" class="cta-button urdu-content" style="margin-top: 30px;">فری ٹرائل بُک کریں</a>
+        <a href="contact.html" class="cta-button english-content" style="margin-top: 30px;">Book a Free Trial</a>
     </section>
 
-    <footer>
-        <p>&copy; 2024 نور البُرہان اکیڈمی۔ تمام حقوق محفوظ ہیں۔</p>
-        <div class="social-links">
-            <a href="#">فیس بک</a> | <a href="#">واٹس ایپ</a>
+    <footer class="main-footer">
+        <p class="urdu-content">&copy; 2024 نور البُرہان اکیڈمی۔ تمام حقوق محفوظ ہیں۔</p>
+        <p class="english-content">&copy; 2024 Noor Ul Burhan Academy. All rights reserved.</p>
+        
+        <div class="footer-links">
+            <a href="index.html" class="urdu-content">ہوم</a>
+            <a href="index.html" class="english-content">Home</a>
+            | 
+            <a href="about.html" class="urdu-content">ہمارے بارے میں</a>
+            <a href="about.html" class="english-content">About Us</a>
+            | 
+            <a href="contact.html" class="urdu-content">رابطہ</a>
+            <a href="contact.html" class="english-content">Contact</a>
+            | 
+            <a href="privacy.html" style="font-weight: bold; color: #ff9800;" class="urdu-content">پرائیویسی پالیسی</a> 
+            <a href="privacy.html" style="font-weight: bold; color: #ff9800;" class="english-content">Privacy Policy</a> 
         </div>
-        <a href="https://wa.me/923XXXXXXXXX" target="_blank" class="whatsapp-float">
-    <i class="fab fa-whatsapp"></i>
-</a>
-<a href="contact.html#faq" class="faq-float" title="اکثر پوچھے گئے سوالات">
-    <i class="fas fa-question-circle"></i>
-</a>
-<footer class="main-footer">
-    <div class="footer-links">
-        <a href="index.html">ہوم</a> | 
-        <a href="about.html">ہمارے بارے میں</a> | 
-        <a href="contact.html">رابطہ</a> | 
-        <a href="privacy.html" style="font-weight: bold; color: #ff9800;">پرائیویسی پالیسی</a> 
-    </div>
+        
+        <div class="social-links">
+            <a href="#" class="urdu-content">فیس بک</a>
+            <a href="#" class="english-content">Facebook</a>
+            | 
+            <a href="#" class="urdu-content">واٹس ایپ</a>
+            <a href="#" class="english-content">WhatsApp</a>
+        </div>
+        
+        <a href="https://wa.me/923" target="_blank" class="whatsapp-float">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="contact.html#faq" class="faq-float" title="اکثر پوچھے گئے سوالات">
+            <i class="fas fa-question-circle"></i>
+        </a>
     </footer>
-
-    </footer>
+    
     <div id="cookie-banner" class="cookie-banner" style="display:none;">
         <p>
-            ہم آپ کے تجربے کو بہتر بنانے کے لیے کوکیز کا استعمال کرتے ہیں۔ ہماری خدمات جاری رکھنے کے لیے براہ کرم ہماری 
-            <a href="privacy.html" class="cookie-link">پرائیویسی پالیسی</a> 
-            ملاحظہ فرمائیں۔
+            <span class="urdu-content">ہم آپ کے تجربے کو بہتر بنانے کے لیے کوکیز کا استعمال کرتے ہیں۔ ہماری خدمات جاری رکھنے کے لیے براہ کرم ہماری <a href="privacy.html" class="cookie-link">پرائیویسی پالیسی</a> ملاحظہ فرمائیں۔</span>
+            <span class="english-content">We use cookies to enhance your experience. Please view our <a href="privacy.html" class="cookie-link">Privacy Policy</a> to continue using our services.</span>
         </p>
-        <button id="accept-cookies" class="cookie-accept-btn">میں متفق ہوں</button>
+        <button id="accept-cookies" class="cookie-accept-btn urdu-content">میں متفق ہوں</button>
+        <button id="accept-cookies-en" class="cookie-accept-btn english-content">I Agree</button>
     </div>
     
-    </body>
-    <script src="script.js"></script> 
+    <script>
+        // === 1. زبان ٹوگل فنکشن (Language Toggle Function) ===
+        const langToggleBtn = document.getElementById('lang-toggle-btn');
+        const body = document.body;
+
+        function updateContent(isEnglish) {
+            const urduElements = document.querySelectorAll('.urdu-content');
+            const englishElements = document.querySelectorAll('.english-content');
+
+            urduElements.forEach(el => {
+                // Determine display type based on tag name (to handle block vs inline)
+                el.style.display = isEnglish ? 'none' : el.tagName === 'LI' || el.tagName === 'A' || el.tagName === 'SPAN' || el.tagName === 'STRONG' ? 'inline' : 'block';
+            });
+            englishElements.forEach(el => {
+                el.style.display = isEnglish ? (el.tagName === 'LI' || el.tagName === 'A' || el.tagName === 'SPAN' || el.tagName === 'STRONG' ? 'inline' : 'block') : 'none';
+            });
+            
+            // Special handling for search bar visibility
+            const searchUrdu = document.getElementById('site-search');
+            const searchEnglish = document.getElementById('site-search-en');
+            if(searchUrdu) searchUrdu.style.display = isEnglish ? 'none' : 'block';
+            if(searchEnglish) searchEnglish.style.display = isEnglish ? 'block' : 'none';
+        }
+
+        function toggleLanguage() {
+            body.classList.toggle('english-mode');
+            const isEnglish = body.classList.contains('english-mode');
+            
+            // 1. Language State
+            if (isEnglish) {
+                localStorage.setItem('language', 'english');
+                langToggleBtn.textContent = 'اردو / Urdu';
+                document.documentElement.setAttribute('lang', 'en'); 
+                document.documentElement.setAttribute('dir', 'ltr');
+            } else {
+                localStorage.setItem('language', 'urdu');
+                langToggleBtn.textContent = 'English / اردو';
+                document.documentElement.setAttribute('lang', 'ur'); 
+                document.documentElement.setAttribute('dir', 'rtl'); 
+            }
+            
+            // 2. Content Switching
+            updateContent(isEnglish);
+        }
+        
+        if (langToggleBtn) {
+            langToggleBtn.addEventListener('click', toggleLanguage);
+        }
+
+        // پیج لوڈ ہونے پر پچھلی سیٹنگز اپلائی کریں
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('language');
+            const isEnglish = (savedLang === 'english');
+
+            if (isEnglish) {
+                // If English is saved, apply classes and update attributes immediately
+                body.classList.add('english-mode');
+                if (langToggleBtn) {
+                    langToggleBtn.textContent = 'اردو / Urdu';
+                }
+                document.documentElement.setAttribute('lang', 'en');
+                document.documentElement.setAttribute('dir', 'ltr');
+            } else {
+                 if (langToggleBtn) {
+                    langToggleBtn.textContent = 'English / اردو';
+                }
+            }
+            
+            // Apply initial content state based on saved language
+            updateContent(isEnglish);
+            
+            // کوکی بینر کو انیشیئلائز کریں
+            setupCookieBanner();
+        });
+
+        // === 2. کوکی بینر فنکشن (Cookie Banner Function) ===
+        function setupCookieBanner() {
+            const cookieBanner = document.getElementById('cookie-banner');
+            const acceptBtnUrdu = document.getElementById('accept-cookies');
+            const acceptBtnEnglish = document.getElementById('accept-cookies-en');
+
+            if (localStorage.getItem('cookiesAccepted') === 'true') {
+                return;
+            }
+
+            if (cookieBanner) {
+                 cookieBanner.style.display = 'flex';
+            }
+
+            const acceptCookie = () => {
+                localStorage.setItem('cookiesAccepted', 'true');
+                if (cookieBanner) {
+                    cookieBanner.style.display = 'none';
+                }
+            };
+            
+            // Note: We need to handle both language buttons for acceptance
+            if (acceptBtnUrdu) acceptBtnUrdu.addEventListener('click', acceptCookie);
+            if (acceptBtnEnglish) acceptBtnEnglish.addEventListener('click', acceptCookie);
+        }
+    </script>
     
 </body>
 </html>

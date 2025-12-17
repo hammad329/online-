@@ -1,4 +1,31 @@
-/* Google Font Import for Urdu/Arabic */
+
+/* ڈیفالٹ رنگ (Light Mode) */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --header-bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --accent-color: #2e7d32; /* سبز رنگ */
+}
+
+/* ڈارک موڈ کے رنگ */
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --header-bg: #1f1f1f;
+    --card-bg: #1e1e1e;
+    --accent-color: #81c784; /* تھوڑا ہلکا سبز */
+}
+
+/* اب اپنی پوری CSS میں جہاں جہاں رنگ استعمال کیے ہیں وہاں ان Variables کو لگائیں */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background 0.3s, color 0.3s;
+}
+
+.main-header { background-color: var(--header-bg); }
+.course-card { background-color: var(--card-bg); border: 1px solid #444; }/* Google Font Import for Urdu/Arabic */
 @import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
 
 /* Basic Settings and RTL Setup */
@@ -10,6 +37,11 @@ body {
     text-align: right;
     background-color: #f4f4f9; 
     color: #333;
+}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+
+body {
+    font-family: 'Noto Nastaliq Urdu', serif;
 }
 /* Basic Settings and RTL Setup میں Body پیڈنگ شامل کریں */
 body {
@@ -67,8 +99,51 @@ section { padding: 60px 5%; }
 .trial-btn { background-color: #ff9800; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; transition: background-color 0.3s; text-decoration: none; }
 .trial-btn:hover { background-color: #f57c00; }
 
-.lang-toggle-btn { background-color: #f5f5f5; color: #333; border: 1px solid #ccc; padding: 8px 15px; border-radius: 5px; cursor: pointer; font-size: 14px; margin: 0 15px; transition: background-color 0.3s; font-family: inherit; }
+/* لینگویج بٹن کا مین ڈیزائن */
+#lang-toggle-btn {
+    background: linear-gradient(135deg, #2e7d32, #1b5e20); /* خوبصورت سبز رنگ (Islamic Theme) */
+    color: white;
+    border: 2px solid #ffffff;
+    padding: 8px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 50px; /* مکمل گول کنارے (Pill Shape) */
+    cursor: pointer;
+    transition: all 0.3s ease; /* حرکت میں نرمی */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap; /* ٹیکسٹ ایک ہی لائن میں رہے */
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
 
+/* بٹن پر جب ماؤس لے کر جائیں (Hover Effect) */
+#lang-toggle-btn:hover {
+    background: white;
+    color: #1b5e20;
+    border-color: #1b5e20;
+    transform: translateY(-3px); /* تھوڑا اوپر اٹھنا */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* کلک کرنے پر اثر */
+#lang-toggle-btn:active {
+    transform: translateY(0);
+}
+
+/* موبائل کے لیے بٹن کی سیٹنگ */
+@media screen and (max-width: 768px) {
+    #lang-toggle-btn {
+        padding: 6px 15px;
+        font-size: 13px;
+        position: fixed; /* موبائل پر اسے ایک جگہ فکس کر سکتے ہیں */
+        top: 15px;
+        left: 15px; /* اگر اردو موڈ ہے تو خود بخود ایڈجسٹ ہو جائے گا */
+        z-index: 10001;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+}
 /* ---------------------------------------------------- */
 /* 2. Hero & Banner */
 /* ---------------------------------------------------- */
@@ -489,6 +564,7 @@ footer { background-color: #333; color: white; text-align: center; padding: 20px
     background-color: #ffebee; /* ہلکا سرخ */
     color: #c62828; /* گہرا سرخ */
     border: 1px solid #e53935;
+}
     /* ---------------------------------------------------- */
 /* Updated Teacher Card Styling                         */
 /* ---------------------------------------------------- */
@@ -732,4 +808,108 @@ footer { background-color: #333; color: white; text-align: center; padding: 20px
         max-width: 100%;
         order: 3; /* موبائل پر نیچے لے جائیں */
     }
+}/* 1. teacher-list کے اندر موجود کارڈ کی چوڑائی کو بڑھائیں */
+.teacher-list .teacher-card {
+    /* پرانی ویلیو 280px یا اس سے کم ہو سکتی ہے */
+    width: 320px;       /* چوڑائی کو 320px تک بڑھائیں تاکہ نام آسانی سے فٹ ہو جائے */
+    min-height: auto;   /* اگر min-height سیٹ ہو تو اسے ہٹا دیں یا auto کر دیں */
+    margin: 15px;       /* باقی سٹائلز */
+    padding: 20px;
+    box-sizing: border-box; 
+    /* ... باقی سٹائلز ... */
+}
+
+/* 2. نام (h4) کو اگلی لائن میں جانے کی اجازت دیں (اگر بہت لمبا ہو) */
+.teacher-card h4 {
+    white-space: normal;      /* نام کو اگلی لائن میں جانے کی اجازت دیتا ہے */
+    overflow-wrap: break-word; /* اگر ایک لفظ بہت لمبا ہو تو اسے توڑ دیتا ہے */
+    /* ... باقی سٹائلز جیسے فونٹ سائز ... */
+}/* موبائل کے لیے ہیڈر کی سیٹنگ */
+@media screen and (max-width: 768px) {
+    .main-header {
+        display: flex;
+        flex-direction: column; /* چیزوں کو ایک دوسرے کے نیچے لانے کے لیے */
+        align-items: center;
+        text-align: center;
+        height: auto; /* ہیڈر کی اونچائی خودکار ہو جائے */
+        padding: 10px 5px;
+        position: relative; /* اگر فکسڈ ہے تو اسے سیٹ کریں */
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    /* مینو (Links) کو ایک لائن میں یا مناسب طریقے سے دکھانے کے لیے */
+    .main-nav ul {
+        display: flex;
+        flex-wrap: wrap; /* لنکس اگر زیادہ ہوں تو اگلی لائن میں آ جائیں */
+        justify-content: center;
+        padding: 0;
+        gap: 10px;
+        list-style: none;
+    }
+
+    .main-nav ul li a {
+        font-size: 14px; /* موبائل پر فونٹ تھوڑا چھوٹا */
+        padding: 5px;
+    }
+
+    /* سرچ بار کو موبائل پر پورا چوڑا کرنے کے لیے */
+.search-container {
+    display: flex;
+    align-items: center;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    padding: 2px 15px;
+    
+    /* یہاں سے سائز کنٹرول ہوگا */
+    width: 350px; /* پی سی کے لیے ایک فکس چوڑائی */
+    min-height: 40px; /* اونچائی بھی فکس کر دیں */
+    
+    transition: none; /* سائز بدلتے وقت جھٹکا ختم کرنے کے لیے */
+}
+
+#site-search {
+    width: 100%; /* باکس کے اندر پوری جگہ گھیرے */
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+/* موبائل کے لیے سیٹنگ */
+@media screen and (max-width: 768px) {
+    .search-container {
+        width: 90%; /* موبائل پر سکرین کے حساب سے 90 فیصد ہو جائے */
+        margin: 10px auto;
+    }
+}.whatsapp-bubble {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    padding: 10px 20px;
+    border-radius: 30px 30px 5px 30px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}/* اینیمیشن کی ابتدائی حالت */
+.reveal {
+    position: relative;
+    transform: translateY(50px); /* 50 پکسل نیچے سے شروع ہوگا */
+    opacity: 0;
+    transition: all 0.8s ease-out; /* 0.8 سیکنڈ میں اینیمیشن مکمل ہوگی */
+}
+
+/* جب اینیمیشن ایکٹو ہو جائے */
+.reveal.active {
+    transform: translateY(0);
+    opacity: 1;
 }

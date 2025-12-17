@@ -3,124 +3,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ہوم - نور البُرہان اکیڈمی</title>
-    
-    <head>
-    <title>نور البُرہان اکیڈمی: آن لائن قرآن، تجوید اور حفظ کورسز</title>
+    <title>ہوم - نور البُرہان اکیڈمی: آن لائن قرآن، تجوید اور حفظ کورسز</title>
     <meta name="description" content="نور البُرہان اکیڈمی سے آن لائن قرآن، تجوید، حفظ اور اسلامی تعلیمات سیکھیں۔ خواتین اور مرد اساتذہ دستیاب ہیں۔ دنیا بھر میں لائیو کلاسز۔">
     <meta name="keywords" content="آن لائن قرآن، تجوید کورس، حفظ قرآن، نور البُرہان اکیڈمی، لائیو قرآن کلاس، اسلامی تعلیمات، خواتین استاد">
-    </head>
-    <style>
-/* Critical CSS for Fast Load (Hero Section and Header) */
-.main-header {
-    background-color: #004d40;
-    padding: 15px 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    direction: rtl;
-    position: sticky;
-    top: 40px; /* Promo bar کے نیچے */
-    z-index: 998;
-}
-
-.logo img {
-    height: 40px;
-}
-
-.nav-links a {
-    color: white;
-    text-decoration: none;
-    font-size: 17px;
-    margin-right: 25px;
-    font-weight: 500;
-    transition: color 0.3s;
-}
-.hero-section {
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('quran_bg.jpg') no-repeat center center/cover;
-    height: 70vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-.hero-section h1 {
-    font-size: 48px;
-    margin-bottom: 10px;
-}
-</style>
+    
     <link rel="stylesheet" href="styles.css"> 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <style>
+        .english-content {
+            display: none; /* By default, hide English content */
+        }
+        /* When 'english-mode' is active, reverse the display */
+        .english-mode .urdu-content {
+            display: none !important;
+        }
+        .english-mode .english-content {
+            display: block !important;
+        }
+        /* For flex elements (like the course-list) */
+        .english-mode .course-list {
+            flex-direction: row; /* Ensure flex layout is maintained */
+        }
+        .english-mode .course-card .english-content {
+            display: block !important;
+        }
+        .english-mode .course-card .urdu-content {
+            display: none !important;
+        }
+    </style>
+    
 </head>
 <body class="urdu-mode">
-    <header class="main-header">
-        <header class="main-header">
-    <div class="logo"><img src="logo.png" alt="نور البُرہان اکیڈمی" loading="lazy"></div>
     
-    <div class="search-container">
-        <input type="text" id="site-search" placeholder="اساتذہ، کورسز یا FAQs تلاش کریں..." dir="rtl">
-        <i class="fas fa-search search-icon"></i>
-        <div id="search-results" class="search-results" style="display: none;"></div>
-    </div>
-    
-    <nav class="nav-links">
-    </nav>
-    <div class="menu-icon"><i class="fas fa-bars"></i></div>
-</header>
+    <header class="main-header" id="main-header-fixed">
+        
         <div class="logo">
-            <a href="index.html">
-                <img src="logo.png" alt="نور البُرہان اکیڈمی لوگو" class="academy-logo">
+            <a href="index.html" class="academy-logo">
+                 <span class="urdu-content">نور البُرہان اکیڈمی</span>
+                 <span class="english-content">NOOR UL BURHAN ACADEMY</span>
             </a>
         </div>
-        <button class="menu-toggle" id="menu-toggle">☰</button>
-        <button class="lang-toggle-btn" id="lang-toggle-btn">English / اردو</button>
+        
+      <button class="lang-toggle-btn" id="lang-toggle-btn">
+    <i class="fas fa-globe"></i> <span>English / اردو</span>
+</button>
+
+        
+       <div class="search-container">
+    <input type="text" id="site-search" placeholder="تلاش کریں..." dir="rtl">
+    <i class="fas fa-search search-icon"></i>
+    <div id="search-results" class="search-results" style="display: none;"></div>
+</div>
         <nav class="main-nav" id="main-nav">
             <ul>
-                <li class="active"><a href="index.html">ہوم</a></li>
-                <li><a href="courses.html">کورسز</a></li>
-                <li><a href="teachers.html">اساتذہ</a></li>
-                <li><a href="pricing.html">فیس پلانز</a></li>
-                <li><a href="about.html">ہمارے بارے میں</a></li>
-                <li><a href="contact.html">رابطہ</a></li>
+                <li class="active">
+                    <a href="index.html" class="urdu-content">ہوم</a>
+                    <a href="index.html" class="english-content">Home</a>
+                </li>
+                <li>
+                    <a href="courses.html" class="urdu-content">کورسز</a>
+                    <a href="courses.html" class="english-content">Courses</a>
+                </li>
+                <li>
+                    <a href="teachers.html" class="urdu-content">اساتذہ</a>
+                    <a href="teachers.html" class="english-content">Teachers</a>
+                </li>
+                <li>
+                    <a href="pricing.html" class="urdu-content">فیس پلانز</a>
+                    <a href="pricing.html" class="english-content">Pricing Plans</a>
+                </li>
+                <li>
+                    <a href="about.html" class="urdu-content">ہمارے بارے میں</a>
+                    <a href="about.html" class="english-content">About Us</a>
+                </li>
+                <li>
+                    <a href="contact.html" class="urdu-content">رابطہ</a>
+                    <a href="contact.html" class="english-content">Contact</a>
+                </li>
+                <li>
+                    <a href="privacy.html" class="urdu-content">پرائیویسی</a>
+                    <a href="privacy.html" class="english-content">Privacy</a>
+                </li>
             </ul>
         </nav>
-        <a href="contact.html" class="trial-btn">فری ٹرائل بُک کریں</a>
+        
+        <a href="contact.html" class="trial-btn urdu-content">فری ٹرائل بُک کریں</a>
+        <a href="contact.html" class="trial-btn english-content">Book a Free Trial</a>
+
     </header>
 
-    <section id="home" class="hero">
+    <section id="home" class="hero" >
         <div class="hero-content">
-            <h2>قرآن مجید سیکھیں، گھر کی سہولت سے!</h2>
-            <p>دنیا بھر کے طلباء کے لیے ون-ٹو-ون آن لائن قرآن کلاسز۔</p>
-            <a href="contact.html" class="cta-button">ابھی رجسٹریشن کروائیں</a>
+            <h2 class="urdu-content">قرآن مجید سیکھیں، گھر کی سہولت سے!</h2>
+            <h2 class="english-content">Learn the Holy Quran, from the comfort of your home!</h2>
+            
+            <p class="urdu-content">دنیا بھر کے طلباء کے لیے ون-ٹو-ون آن لائن قرآن کلاسز۔</p>
+            <p class="english-content">One-to-one online Quran classes for students worldwide.</p>
+            
+            <a href="contact.html" class="cta-button urdu-content">ابھی رجسٹریشن کروائیں</a>
+            <a href="contact.html" class="cta-button english-content">Register Now</a>
         </div>
     </section>
 
     <section id="courses-summary" class="summary-section">
-        <h3>ہمارے کورسز کا خلاصہ</h3>
-        <p class="section-description">ہم نورانی قاعدہ سے لے کر حفظ قرآن اور تفسیر تک ہر سطح کی تعلیم فراہم کرتے ہیں۔</p>
+        <h3 class="urdu-content">ہمارے کورسز کا خلاصہ</h3>
+        <h3 class="english-content">Our Courses Summary</h3>
+        
+        <p class="section-description urdu-content">ہم نورانی قاعدہ سے لے کر حفظ قرآن اور تفسیر تک ہر سطح کی تعلیم فراہم کرتے ہیں۔</p>
+        <p class="section-description english-content">We offer all levels of education, from Noorani Qaida to Hifz-e-Quran and Tafseer.</p>
+        
         <div class="course-list">
-            <div class="course-card"><h4>نورانی قاعدہ</h4><p>بنیاد مضبوط کریں۔</p></div>
-            <div class="course-card"><h4>ناظرہ قرآن</h4><p>تجوید کے ساتھ روانی لائیں۔</p></div>
-            <div class="course-card"><h4>حفظ قرآن</h4><p>منظم حفظ کا نظام۔</p></div>
+            <div class="course-card">
+                <h4 class="urdu-content">نورانی قاعدہ</h4>
+                <h4 class="english-content">Noorani Qaida</h4>
+                <p class="urdu-content">بنیاد مضبوط کریں۔</p>
+                <p class="english-content">Strengthen the foundation.</p>
+            </div>
+            <div class="course-card">
+                <h4 class="urdu-content">ناظرہ قرآن</h4>
+                <h4 class="english-content">Nazra Quran</h4>
+                <p class="urdu-content">تجوید کے ساتھ روانی لائیں۔</p>
+                <p class="english-content">Fluency with Tajweed.</p>
+            </div>
+            <div class="course-card">
+                <h4 class="urdu-content">حفظ قرآن</h4>
+                <h4 class="english-content">Hifz-e-Quran</h4>
+                <p class="urdu-content">منظم حفظ کا نظام۔</p>
+                <p class="english-content">Structured Memorization System.</p>
+            </div>
         </div>
-        <a href="courses.html" class="cta-button summary-btn">تمام کورسز دیکھیں</a>
+        <a href="courses.html" class="cta-button summary-btn urdu-content">تمام کورسز دیکھیں</a>
+        <a href="courses.html" class="cta-button summary-btn english-content">View All Courses</a>
     </section>
 
     <section id="teachers-summary" class="summary-section teachers-bg">
-        <h3>ہمارے مستند اساتذہ</h3>
-        <p class="section-description">ہماری اکیڈمی میں تجربہ کار اور مستند مرد و خواتین اساتذہ قرآن مجید پڑھاتے ہیں۔</p>
-        <a href="teachers.html" class="cta-button summary-btn">تمام اساتذہ سے ملیں</a>
+        <h3 class="urdu-content">ہمارے مستند اساتذہ</h3>
+        <h3 class="english-content">Our Qualified Teachers</h3>
+        <p class="section-description urdu-content">ہماری اکیڈمی میں تجربہ کار اور مستند مرد و خواتین اساتذہ قرآن مجید پڑھاتے ہیں۔</p>
+        <p class="section-description english-content">Our academy employs experienced and certified male and female Quran tutors.</p>
+        <a href="teachers.html" class="cta-button summary-btn urdu-content">تمام اساتذہ سے ملیں</a>
+        <a href="teachers.html" class="cta-button summary-btn english-content">Meet All Teachers</a>
     </section>
 
     <section id="testimonials" class="testimonials-section">
-        <h3>ہمارے طلباء کی کامیابی کی کہانیاں</h3>
-        <p class="section-description">سنیں کہ ہمارے طلباء اور ان کے والدین ہماری آن لائن کلاسز کے بارے میں کیا کہتے ہیں۔</p>
+        <h3 class="urdu-content">ہمارے طلباء کی کامیابی کی کہانیاں</h3>
+        <h3 class="english-content">Success Stories from Our Students</h3>
+        <p class="section-description urdu-content">سنیں کہ ہمارے طلباء اور ان کے والدین ہماری آن لائن کلاسز کے بارے میں کیا کہتے ہیں۔</p>
+        <p class="section-description english-content">Hear what our students and their parents have to say about our online classes.</p>
         
         <div class="testimonial-slider">
-            
             <div class="testimonial-card">
                 <i class="fas fa-quote-right quote-icon"></i>
                 <p class="review-text">"نور البُرہان اکیڈمی کا حفظ کا طریقہ کار شاندار ہے۔ میرے بیٹے نے صرف دو سال میں پورا قرآن مجید یاد کر لیا، الحمدللہ! استاد بہت صابر اور مہربان تھے۔"</p>
@@ -129,7 +161,6 @@
                     <span class="reviewer-location">ریاض، سعودی عرب</span>
                 </div>
             </div>
-
             <div class="testimonial-card">
                 <i class="fas fa-quote-right quote-icon"></i>
                 <p class="review-text">"میں کام کے بعد اپنی کلاس لیتی ہوں، اور استاد کا لچکدار وقت دینا میرے لیے بہت مددگار ثابت ہوا ہے۔ تجوید میں بہتری آئی ہے اور اب پڑھنے میں مزہ آتا ہے۔"</p>
@@ -138,7 +169,6 @@
                     <span class="reviewer-location">مانچسٹر، برطانیہ</span>
                 </div>
             </div>
-            
             <div class="testimonial-card">
                 <i class="fas fa-quote-right quote-icon"></i>
                 <p class="review-text">"میرے چھوٹے بچوں نے نورانی قاعدہ اتنی جلدی سیکھ لیا کہ مجھے یقین نہیں آیا۔ استانی بہت حوصلہ افزائی کرتی ہیں اور کلاس بہت انٹریکٹو ہوتی ہے۔"</p>
@@ -149,29 +179,41 @@
             </div>
             
         </div>
-        <a href="contact.html" class="cta-button summary-btn" style="background-color: #e53935;">اپنے جائزے کو شامل کریں</a>
+        <a href="contact.html" class="cta-button summary-btn urdu-content" style="background-color: #e53935;">اپنے جائزے کو شامل کریں</a>
+        <a href="contact.html" class="cta-button summary-btn english-content" style="background-color: #e53935;">Add Your Review</a>
     </section>
-    
+
     <section id="pricing-summary" class="summary-section">
-        <h3>مناسب فیس پلانز</h3>
-        <p class="section-description">اپنے مطالعہ کی ضروریات کے مطابق بہترین پیکیج کا انتخاب کریں۔</p>
-        <a href="pricing.html" class="cta-button summary-btn">تفصیلی پلانز دیکھیں</a>
+        <h3 class="urdu-content">مناسب فیس پلانز</h3>
+        <h3 class="english-content">Affordable Pricing Plans</h3>
+        <p class="section-description urdu-content">اپنے مطالعہ کی ضروریات کے مطابق بہترین پیکیج کا انتخاب کریں۔</p>
+        <p class="section-description english-content">Choose the best package according to your study needs.</p>
+        <a href="pricing.html" class="cta-button summary-btn urdu-content">تفصیلی پلانز دیکھیں</a>
+        <a href="pricing.html" class="cta-button summary-btn english-content">View Detailed Plans</a>
+    </section>
+
+    <section class="cta-section">
+        <h3 class="urdu-content">فری ٹرائل کلاس کے لیے تیار ہیں؟</h3>
+        <h3 class="english-content">Ready for a Free Trial Class?</h3>
+        <p class="urdu-content">آج ہی بُک کریں اور اپنی پہلی کلاس کا تجربہ مفت کریں۔</p>
+        <p class="english-content">Book today and experience your first class free of charge.</p>
+        <a href="contact.html" class="cta-button urdu-content">ابھی رابطہ کریں</a>
+        <a href="contact.html" class="cta-button english-content">Contact Now</a>
     </section>
     
-    <section class="cta-section">
-        <h3>فری ٹرائل کلاس کے لیے تیار ہیں؟</h3>
-        <p>آج ہی بُک کریں اور اپنی پہلی کلاس کا تجربہ مفت کریں۔</p>
-        <a href="contact.html" class="cta-button">ابھی رابطہ کریں</a>
-    </section>
-<section id="timezone-converter" class="converter-section">
-        <h3>عالمی ٹائم زون کنورٹر</h3>
-        <p class="section-description">یہاں آپ ہمارے معیاری ٹائم (PKT: پاکستان اسٹینڈرڈ ٹائم) کو اپنے مقامی وقت میں تبدیل کر سکتے ہیں۔</p>
+    <section id="timezone-converter" class="converter-section">
+        <h3 class="urdu-content">عالمی ٹائم زون کنورٹر</h3>
+        <h3 class="english-content">Global Time Zone Converter</h3>
+        <p class="section-description urdu-content">یہاں آپ ہمارے معیاری ٹائم (PKT: پاکستان اسٹینڈرڈ ٹائم) کو اپنے مقامی وقت میں تبدیل کر سکتے ہیں۔</p>
+        <p class="section-description english-content">Here you can convert our standard time (PKT: Pakistan Standard Time) to your local time.</p>
         
         <div class="converter-box">
             <div class="input-group">
-                <label for="local-time">اپنا مقامی وقت منتخب کریں:</label>
+                <label for="local-timezone" class="urdu-content">اپنا مقامی ٹائم زون منتخب کریں:</label>
+                <label for="local-timezone" class="english-content">Select your Local Time Zone:</label>
                 <select id="local-timezone" class="input-field" dir="ltr">
-                    <option value="" disabled selected>ٹائم زون منتخب کریں</option>
+                    <option value="" disabled selected class="urdu-content">ٹائم زون منتخب کریں</option>
+                    <option value="" disabled selected class="english-content">Select Time Zone</option>
                     <option value="America/New_York">US/Canada (EST)</option>
                     <option value="Europe/London">لندن (GMT/BST)</option>
                     <option value="Asia/Riyadh">ریاض (AST)</option>
@@ -182,50 +224,228 @@
             </div>
 
             <div class="input-group">
-                <label for="academy-time">ہماری اکیڈمی کا وقت (PKT):</label>
+                <label for="academy-time" class="urdu-content">اکیڈمی کا وقت (PKT) منتخب کریں:</label>
+                <label for="academy-time" class="english-content">Select Academy Time (PKT):</label>
                 <input type="time" id="academy-time" value="09:00" class="input-field" dir="ltr">
             </div>
 
             <div class="result-box">
-                <button id="convert-btn" class="cta-button">وقت تبدیل کریں</button>
-                <p id="conversion-result" class="result-text">
+                <button id="convert-btn" class="cta-button urdu-content">وقت تبدیل کریں</button>
+                <button id="convert-btn" class="cta-button english-content">Convert Time</button>
+                <p id="conversion-result" class="result-text urdu-content">
                     تبدیل شدہ وقت یہاں نظر آئے گا۔
+                </p>
+                <p id="conversion-result-en" class="result-text english-content">
+                    Converted time will appear here.
                 </p>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2024 نور البُرہان اکیڈمی۔ تمام حقوق محفوظ ہیں۔</p>
+        <div class="footer-links">
+            <a href="index.html" class="urdu-content">ہوم</a>
+            <a href="index.html" class="english-content">Home</a>
+            | 
+            <a href="about.html" class="urdu-content">ہمارے بارے میں</a>
+            <a href="about.html" class="english-content">About Us</a>
+            | 
+            <a href="contact.html" class="urdu-content">رابطہ</a>
+            <a href="contact.html" class="english-content">Contact</a>
+            | 
+            <a href="privacy.html" style="font-weight: bold; color: #ff9800;" class="urdu-content">پرائیویسی پالیسی</a> 
+            <a href="privacy.html" style="font-weight: bold; color: #ff9800;" class="english-content">Privacy Policy</a> 
+        </div>
+        <p class="urdu-content">&copy; 2024 نور البُرہان اکیڈمی۔ تمام حقوق محفوظ ہیں۔</p>
+        <p class="english-content">&copy; 2024 Noor Ul Burhan Academy. All rights reserved.</p>
         <div class="social-links">
             <a href="#">فیس بک</a> | <a href="#">واٹس ایپ</a>
         </div>
-        <a href="https://wa.me/923XXXXXXXXX" target="_blank" class="whatsapp-float">
-    <i class="fab fa-whatsapp"></i>
-</a>
-<a href="contact.html#faq" class="faq-float" title="اکثر پوچھے گئے سوالات">
-    <i class="fas fa-question-circle"></i>
-</a>
-<footer class="main-footer">
-    <div class="footer-links">
-        <a href="index.html">ہوم</a> | 
-        <a href="about.html">ہمارے بارے میں</a> | 
-        <a href="contact.html">رابطہ</a> | 
-        <a href="privacy.html" style="font-weight: bold; color: #ff9800;">پرائیویسی پالیسی</a> 
-    </div>
     </footer>
-    </footer>
+    
     <div id="cookie-banner" class="cookie-banner" style="display:none;">
-        <p>
+        <p class="urdu-content">
             ہم آپ کے تجربے کو بہتر بنانے کے لیے کوکیز کا استعمال کرتے ہیں۔ ہماری خدمات جاری رکھنے کے لیے براہ کرم ہماری 
             <a href="privacy.html" class="cookie-link">پرائیویسی پالیسی</a> 
             ملاحظہ فرمائیں۔
         </p>
-        <button id="accept-cookies" class="cookie-accept-btn">میں متفق ہوں</button>
+        <p class="english-content">
+            We use cookies to enhance your experience. Please view our 
+            <a href="privacy.html" class="cookie-link">Privacy Policy</a> 
+            to continue using our services.
+        </p>
+        <button id="accept-cookies" class="cookie-accept-btn urdu-content">میں متفق ہوں</button>
+        <button id="accept-cookies-en" class="cookie-accept-btn english-content">I Agree</button>
     </div>
     
-    </body>
-    <script src="script.js"></script> 
+    <a href="https://wa.me/923XXXXXXXXX" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="contact.html#faq" class="faq-float" title="اکثر پوچھے گئے سوالات">
+        <i class="fas fa-question-circle"></i>
+    </a>
+    
+    
+    <script>
+        // === 1. زبان ٹوگل فنکشن (Language Toggle Function) - UPDATED ===
+        const langToggleBtn = document.getElementById('lang-toggle-btn');
+        const body = document.body;
+
+        function updateContent(isEnglish) {
+            const urduElements = document.querySelectorAll('.urdu-content');
+            const englishElements = document.querySelectorAll('.english-content');
+
+            urduElements.forEach(el => {
+                el.style.display = isEnglish ? 'none' : el.tagName === 'LI' || el.tagName === 'A' ? 'inline' : 'block';
+            });
+            englishElements.forEach(el => {
+                el.style.display = isEnglish ? (el.tagName === 'LI' || el.tagName === 'A' ? 'inline' : 'block') : 'none';
+            });
+            
+            // Special handling for search bar visibility
+            document.getElementById('site-search').style.display = isEnglish ? 'none' : 'block';
+            document.getElementById('site-search-en').style.display = isEnglish ? 'block' : 'none';
+            
+            // Special handling for time zone result
+            document.getElementById('conversion-result').style.display = isEnglish ? 'none' : 'block';
+            document.getElementById('conversion-result-en').style.display = isEnglish ? 'block' : 'none';
+
+        }
+
+        function toggleLanguage() {
+            body.classList.toggle('english-mode');
+            const isEnglish = body.classList.contains('english-mode');
+            
+            // 1. Language State
+            if (isEnglish) {
+                localStorage.setItem('language', 'english');
+                langToggleBtn.textContent = 'اردو / Urdu';
+                document.documentElement.setAttribute('lang', 'en'); 
+                document.documentElement.setAttribute('dir', 'ltr');
+            } else {
+                localStorage.setItem('language', 'urdu');
+                langToggleBtn.textContent = 'English / اردو';
+                document.documentElement.setAttribute('lang', 'ur'); 
+                document.documentElement.setAttribute('dir', 'rtl'); 
+            }
+            
+            // 2. Content Switching
+            updateContent(isEnglish);
+            
+            // 3. Rerun Time Converter to update result text
+            setupTimezoneConverter();
+        }
+        
+        if (langToggleBtn) {
+            langToggleBtn.addEventListener('click', toggleLanguage);
+        }
+
+        // پیج لوڈ ہونے پر پچھلی سیٹنگز اپلائی کریں
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('language');
+            const isEnglish = (savedLang === 'english');
+
+            if (isEnglish) {
+                // If English is saved, apply classes and update attributes immediately
+                body.classList.add('english-mode');
+                if (langToggleBtn) {
+                    langToggleBtn.textContent = 'اردو / Urdu';
+                }
+                document.documentElement.setAttribute('lang', 'en');
+                document.documentElement.setAttribute('dir', 'ltr');
+            } else {
+                 if (langToggleBtn) {
+                    langToggleBtn.textContent = 'English / اردو';
+                }
+            }
+            
+            // Apply initial content state based on saved language
+            updateContent(isEnglish);
+            
+            // ٹائم زون کنورٹر کو بھی انیشیئلائز کریں
+            setupTimezoneConverter();
+            // کوکی بینر کو انیشیئلائز کریں
+            setupCookieBanner();
+        });
+
+        // === 2. ٹائم زون کنورٹر فنکشن (Timezone Converter Function) ===
+        function setupTimezoneConverter() {
+            const academyTimeInput = document.getElementById('academy-time');
+            const localTimezoneSelect = document.getElementById('local-timezone');
+            const convertBtn = document.getElementById('convert-btn');
+            const resultTextUrdu = document.getElementById('conversion-result');
+            const resultTextEnglish = document.getElementById('conversion-result-en');
+
+            if (!convertBtn || !academyTimeInput || !localTimezoneSelect) return;
+
+            const isEnglishMode = body.classList.contains('english-mode');
+            const resultText = isEnglishMode ? resultTextEnglish : resultTextUrdu;
+
+            // یہ فنکشن conversion کو ہینڈل کرتا ہے
+            const convertTime = () => {
+                const selectedTime = academyTimeInput.value; // e.g., "09:00"
+                const targetTimezone = localTimezoneSelect.value;
+                const [hours, minutes] = selectedTime.split(':');
+
+                if (!targetTimezone) {
+                    resultText.textContent = isEnglishMode ? "Please select a time zone." : "براہ کرم ٹائم زون منتخب کریں۔";
+                    return;
+                }
+
+                // Use the Date object for accurate time zone conversion
+                const now = new Date();
+                const pktDate = new Date(now.getFullYear(), now.getMonth(), now.getDate(), parseInt(hours, 10), parseInt(minutes, 10));
+
+                const options = {
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    timeZone: targetTimezone,
+                    hour12: true, 
+                };
+
+                const convertedTime = new Intl.DateTimeFormat('en-US', options).format(pktDate);
+                const timezoneName = new Intl.DateTimeFormat('en-US', { timeZoneName: 'short', timeZone: targetTimezone }).format(pktDate).split(' ')[1];
+
+                if (isEnglishMode) {
+                    resultText.innerHTML = `Academy's ${selectedTime} PKT will be **${convertedTime} ${timezoneName}** in your local time.`;
+                } else {
+                    resultText.innerHTML = `اکیڈمی کا ${selectedTime} PKT آپ کے مقامی وقت میں **${convertedTime} ${timezoneName}** ہوگا۔`;
+                }
+                resultText.setAttribute('dir', 'ltr'); // Ensure the time result is LTR
+            };
+
+            convertBtn.addEventListener('click', convertTime);
+            
+            // Initial conversion (must be called outside DOMContentLoaded block for the listener to work)
+            convertTime();
+        }
+        
+        // === 3. کوکی بینر فنکشن (Cookie Banner Function) ===
+        function setupCookieBanner() {
+            const cookieBanner = document.getElementById('cookie-banner');
+            const acceptBtnUrdu = document.getElementById('accept-cookies');
+            const acceptBtnEnglish = document.getElementById('accept-cookies-en');
+
+            if (localStorage.getItem('cookiesAccepted') === 'true') {
+                return;
+            }
+
+            if (cookieBanner) {
+                 cookieBanner.style.display = 'flex';
+            }
+
+            const acceptCookie = () => {
+                localStorage.setItem('cookiesAccepted', 'true');
+                if (cookieBanner) {
+                    cookieBanner.style.display = 'none';
+                }
+            };
+            
+            if (acceptBtnUrdu) acceptBtnUrdu.addEventListener('click', acceptCookie);
+            if (acceptBtnEnglish) acceptBtnEnglish.addEventListener('click', acceptCookie);
+        }
+        
+    </script>
     
 </body>
 </html>

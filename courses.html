@@ -1,124 +1,298 @@
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
-    <title>کورسز اور پیکیجز - نور البُرہان اکیڈمی</title>
-
-    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>تمام کورسز اور نصاب - نور البُرہان اکیڈمی</title>
     <meta name="description" content="نور البُرہان اکیڈمی کے مکمل آن لائن کورسز: نورانی قاعدہ، ناظرہ قرآن، حفظ، تجوید میں اجازہ، اور اسلامی فقہ کی بنیادی تعلیمات۔">
     <meta name="keywords" content="قرآن کورسز، تجوید نصاب، حفظ پیکیج، نورانی قاعدہ، اسلامی فقہ کورس">
-    </head>
+    
     <link rel="stylesheet" href="styles.css"> 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <style>
+        .english-content {
+            display: none; /* By default, hide English content */
+        }
+        /* When 'english-mode' is active, reverse the display and direction */
+        .english-mode * {
+            direction: ltr !important;
+            text-align: left !important;
+        }
+        .english-mode .urdu-content {
+            display: none !important;
+        }
+        .english-mode .english-content {
+            display: block !important;
+            text-align: left !important;
+        }
+        /* Special handling for list items and links (inline elements) */
+        .english-mode li .english-content, 
+        .english-mode a .english-content {
+            display: inline !important;
+        }
+    </style>
 </head>
 <body class="urdu-mode">
-    <header class="main-header">
-        <header class="main-header">
-    <div class="logo"><img src="logo.png" alt="نور البُرہان اکیڈمی" loading="lazy"></div>
     
-    <div class="search-container">
-        <input type="text" id="site-search" placeholder="اساتذہ، کورسز یا FAQs تلاش کریں..." dir="rtl">
-        <i class="fas fa-search search-icon"></i>
-        <div id="search-results" class="search-results" style="display: none;"></div>
-    </div>
-    
-    <nav class="nav-links">
-    </nav>
-    <div class="menu-icon"><i class="fas fa-bars"></i></div>
-</header>
-        <div class="logo"><a href="index.html"><img src="logo.png" alt="لوگو" class="academy-logo"></a></div>
-        <button class="menu-toggle" id="menu-toggle">☰</button>
+    <header class="main-header" id="main-header-fixed">
+        
+        <div class="logo">
+            <a href="index.html" class="academy-logo">
+                 <span class="urdu-content">نور البُرہان اکیڈمی</span>
+                 <span class="english-content">NOOR UL BURHAN ACADEMY</span>
+            </a>
+        </div>
+        
         <button class="lang-toggle-btn" id="lang-toggle-btn">English / اردو</button>
+        
+     <div class="search-container">
+    <input type="text" id="site-search" placeholder="تلاش کریں..." dir="rtl">
+    <i class="fas fa-search search-icon"></i>
+    <div id="search-results" class="search-results" style="display: none;"></div>
+</div>
+        
         <nav class="main-nav" id="main-nav">
             <ul>
-                <li><a href="index.html">ہوم</a></li>
-                <li class="active"><a href="courses.html">کورسز</a></li>
-                <li><a href="teachers.html">اساتذہ</a></li>
-                <li><a href="pricing.html">فیس پلانز</a></li>
-                <li><a href="about.html">ہمارے بارے میں</a></li>
-                <li><a href="contact.html">رابطہ</a></li>
+                <li><a href="index.html" class="urdu-content">ہوم</a><a href="index.html" class="english-content">Home</a></li>
+                <li class="active"><a href="courses.html" class="urdu-content">کورسز</a><a href="courses.html" class="english-content">Courses</a></li>
+                <li><a href="teachers.html" class="urdu-content">اساتذہ</a><a href="teachers.html" class="english-content">Teachers</a></li>
+                <li><a href="pricing.html" class="urdu-content">فیس پلانز</a><a href="pricing.html" class="english-content">Pricing Plans</a></li>
+                <li><a href="about.html" class="urdu-content">ہمارے بارے میں</a><a href="about.html" class="english-content">About Us</a></li>
+                <li><a href="contact.html" class="urdu-content">رابطہ</a><a href="contact.html" class="english-content">Contact</a></li>
+                <li><a href="privacy.html" class="urdu-content">پرائیویسی</a><a href="privacy.html" class="english-content">Privacy</a></li>
             </ul>
         </nav>
-        <a href="contact.html" class="trial-btn">فری ٹرائل بُک کریں</a>
+        
+        <a href="contact.html" class="trial-btn urdu-content">فری ٹرائل بُک کریں</a>
+        <a href="contact.html" class="trial-btn english-content">Book a Free Trial</a>
+
     </header>
 
     <section class="page-banner">
-        <h2>ہماری قرآن تعلیمات</h2>
-        <p>نورانی قاعدہ سے لے کر حفظ و تفسیر تک، ہر عمر کے طلباء کے لیے منظم کورسز۔</p>
+        <h2 class="urdu-content">ہماری قرآن تعلیمات</h2>
+        <h2 class="english-content">Our Quranic Education</h2>
+        <p class="urdu-content">نورانی قاعدہ سے لے کر حفظ و تفسیر تک، ہر عمر کے طلباء کے لیے منظم کورسز۔</p>
+        <p class="english-content">Structured courses for students of all ages, from Noorani Qaida to Hifz and Tafseer.</p>
     </section>
 
     <section id="full-courses" class="courses full-detail-section">
+        
         <div class="course-detail-card">
-            <h4><i class="fas fa-book-open"></i> 1. نورانی قاعدہ کورس</h4>
-            <p>یہ کورس نئے طلباء کے لیے تیار کیا گیا ہے تاکہ وہ عربی حروف کی پہچان، صحیح تلفظ (مخارج) اور بنیادی تجوید سیکھیں۔ یہ قرآن پڑھنے کی مضبوط بنیاد فراہم کرتا ہے۔</p>
+            <h4 class="urdu-content"><i class="fas fa-book-open"></i> 1. نورانی قاعدہ کورس</h4>
+            <h4 class="english-content"><i class="fas fa-book-open"></i> 1. Noorani Qaida Course</h4>
+            
+            <p class="urdu-content">یہ کورس نئے طلباء کے لیے تیار کیا گیا ہے تاکہ وہ عربی حروف کی پہچان، صحیح تلفظ (مخارج) اور بنیادی تجوید سیکھیں۔ یہ قرآن پڑھنے کی مضبوط بنیاد فراہم کرتا ہے۔</p>
+            <p class="english-content">This course is designed for new students to learn the recognition of Arabic letters, correct pronunciation (Makharij), and basic Tajweed. It provides a strong foundation for reading the Quran.</p>
+            
             <ul>
-                <li><strong>مدت:</strong> 1 سے 3 ماہ</li>
-                <li><strong>اہداف:</strong> تمام عربی حروف، جوڑ کر پڑھنا، اور حرکات کی پہچان۔</li>
+                <li><strong class="urdu-content">مدت:</strong> 1 سے 3 ماہ</li>
+                <li><strong class="english-content">Duration:</strong> 1 to 3 Months</li>
+                <li><strong class="urdu-content">اہداف:</strong> تمام عربی حروف، جوڑ کر پڑھنا، اور حرکات کی پہچان۔</li>
+                <li><strong class="english-content">Goals:</strong> All Arabic letters, reading combinations, and recognition of vowels (Harakāt).</li>
             </ul>
-            <a href="pricing.html" class="select-plan-btn" style="background-color: #00796b;">فیس پلان دیکھیں</a>
+            <a href="pricing.html" class="select-plan-btn urdu-content" style="background-color: #00796b;">فیس پلان دیکھیں</a>
+            <a href="pricing.html" class="select-plan-btn english-content" style="background-color: #00796b;">View Pricing Plans</a>
         </div>
+        
+        
         <div class="course-detail-card">
-            <h4><i class="fas fa-quran"></i> 2. ناظرہ (تجوید کے ساتھ)</h4>
-            <p>ایک بار جب طالب علم قاعدہ مکمل کر لیتا ہے، تو یہ کورس اسے روانی اور کامل تجوید کے ساتھ قرآن مجید پڑھنے کے قابل بناتا ہے۔</p>
+            <h4 class="urdu-content"><i class="fas fa-quran"></i> 2. ناظرہ (تجوید کے ساتھ)</h4>
+            <h4 class="english-content"><i class="fas fa-quran"></i> 2. Nazra (Recitation with Tajweed)</h4>
+            
+            <p class="urdu-content">ایک بار جب طالب علم قاعدہ مکمل کر لیتا ہے، تو یہ کورس اسے روانی اور کامل تجوید کے ساتھ قرآن مجید پڑھنے کے قابل بناتا ہے۔</p>
+            <p class="english-content">Once the student completes the Qaida, this course enables them to fluently recite the Holy Quran with perfect Tajweed.</p>
+            
             <ul>
-                <li><strong>مدت:</strong> 6 سے 12 ماہ</li>
-                <li><strong>اہداف:</strong> قواعد تجوید کا عملی اطلاق، اور تلاوت میں خوبصورتی۔</li>
+                <li><strong class="urdu-content">مدت:</strong> 6 سے 12 ماہ</li>
+                <li><strong class="english-content">Duration:</strong> 6 to 12 Months</li>
+                <li><strong class="urdu-content">اہداف:</strong> قواعد تجوید کا عملی اطلاق، اور تلاوت میں خوبصورتی۔</li>
+                <li><strong class="english-content">Goals:</strong> Practical application of Tajweed rules, and beauty in recitation.</li>
             </ul>
-            <a href="pricing.html" class="select-plan-btn" style="background-color: #00796b;">فیس پلان دیکھیں</a>
+            <a href="pricing.html" class="select-plan-btn urdu-content" style="background-color: #00796b;">فیس پلان دیکھیں</a>
+            <a href="pricing.html" class="select-plan-btn english-content" style="background-color: #00796b;">View Pricing Plans</a>
         </div>
+        
         <div class="course-detail-card">
-            <h4><i class="fas fa-medal"></i> 3. حفظ قرآن کورس</h4>
-            <p>یہ کورس ان طلباء کے لیے ہے جو اللہ کی کتاب کو مکمل طور پر حفظ (یاد) کرنا چاہتے ہیں۔ اساتذہ ایک منظم نصاب اور روزانہ کی بنیاد پر مؤثر دہرائی کا نظام فراہم کرتے ہیں۔</p>
+            <h4 class="urdu-content"><i class="fas fa-medal"></i> 3. حفظ قرآن کورس</h4>
+            <h4 class="english-content"><i class="fas fa-medal"></i> 3. Hifz-e-Quran Course</h4>
+            
+            <p class="urdu-content">یہ کورس ان طلباء کے لیے ہے جو اللہ کی کتاب کو مکمل طور پر حفظ (یاد) کرنا چاہتے ہیں۔ اساتذہ ایک منظم نصاب اور روزانہ کی بنیاد پر مؤثر دہرائی کا نظام فراہم کرتے ہیں۔</p>
+            <p class="english-content">This course is for students who wish to fully memorize (Hifz) the Book of Allah. Teachers provide a structured curriculum and an effective daily revision system.</p>
+            
             <ul>
-                <li><strong>مدت:</strong> 2 سے 4 سال</li>
-                <li><strong>اہداف:</strong> یومیہ نیا سبق، پچھلے اسباق کا پکا کرنا، اور ہفتہ وار آڈٹ۔</li>
+                <li><strong class="urdu-content">مدت:</strong> 2 سے 4 سال</li>
+                <li><strong class="english-content">Duration:</strong> 2 to 4 Years</li>
+                <li><strong class="urdu-content">اہداف:</strong> یومیہ نیا سبق، پچھلے اسباق کا پکا کرنا، اور ہفتہ وار آڈٹ۔</li>
+                <li><strong class="english-content">Goals:</strong> Daily new lesson, solidifying previous lessons, and weekly audit.</li>
             </ul>
-            <a href="pricing.html" class="select-plan-btn" style="background-color: #00796b;">فیس پلان دیکھیں</a>
+            <a href="pricing.html" class="select-plan-btn urdu-content" style="background-color: #00796b;">فیس پلان دیکھیں</a>
+            <a href="pricing.html" class="select-plan-btn english-content" style="background-color: #00796b;">View Pricing Plans</a>
         </div>
+        
         <div class="course-detail-card">
-            <h4><i class="fas fa-comment-dots"></i> 4. ترجمہ و تفسیر</h4>
-            <p>یہ کورس طلباء کو نہ صرف قرآن پڑھنا بلکہ اسے سمجھنا بھی سکھاتا ہے۔ اس میں منتخب سورتوں کا ترجمہ اور آسان تفسیر شامل ہے۔</p>
+            <h4 class="urdu-content"><i class="fas fa-comment-dots"></i> 4. ترجمہ و تفسیر</h4>
+            <h4 class="english-content"><i class="fas fa-comment-dots"></i> 4. Translation and Tafseer</h4>
+            
+            <p class="urdu-content">یہ کورس طلباء کو نہ صرف قرآن پڑھنا بلکہ اسے سمجھنا بھی سکھاتا ہے۔ اس میں منتخب سورتوں کا ترجمہ اور آسان تفسیر شامل ہے۔</p>
+            <p class="english-content">This course teaches students not only to read the Quran but also to understand it. It includes the translation and simplified Tafseer (Exegesis) of selected Surahs.</p>
+            
             <ul>
-                <li><strong>مدت:</strong> متغیر (Variable)</li>
-                <li><strong>اہداف:</strong> قرآنی آیات کے معنی اور پس منظر کو سمجھنا۔</li>
+                <li><strong class="urdu-content">مدت:</strong> متغیر (Variable)</li>
+                <li><strong class="english-content">Duration:</strong> Variable</li>
+                <li><strong class="urdu-content">اہداف:</strong> قرآنی آیات کے معنی اور پس منظر کو سمجھنا۔</li>
+                <li><strong class="english-content">Goals:</strong> Understanding the meanings and context of Quranic verses.</li>
             </ul>
-            <a href="pricing.html" class="select-plan-btn" style="background-color: #00796b;">فری ٹرائل بُک کریں</a>
+            <a href="contact.html" class="select-plan-btn urdu-content" style="background-color: #00796b;">فری ٹرائل بُک کریں</a>
+            <a href="contact.html" class="select-plan-btn english-content" style="background-color: #00796b;">Book a Free Trial</a>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2024 نور البُرہان اکیڈمی۔ تمام حقوق محفوظ ہیں۔</p>
+        <div class="footer-links">
+            <a href="index.html" class="urdu-content">ہوم</a>
+            <a href="index.html" class="english-content">Home</a>
+            | 
+            <a href="about.html" class="urdu-content">ہمارے بارے میں</a>
+            <a href="about.html" class="english-content">About Us</a>
+            | 
+            <a href="contact.html" class="urdu-content">رابطہ</a>
+            <a href="contact.html" class="english-content">Contact</a>
+            | 
+            <a href="privacy.html" style="font-weight: bold; color: #ff9800;" class="urdu-content">پرائیویسی پالیسی</a> 
+            <a href="privacy.html" style="font-weight: bold; color: #ff9800;" class="english-content">Privacy Policy</a> 
+        </div>
+        <p class="urdu-content">&copy; 2024 نور البُرہان اکیڈمی۔ تمام حقوق محفوظ ہیں۔</p>
+        <p class="english-content">&copy; 2024 Noor Ul Burhan Academy. All rights reserved.</p>
         <div class="social-links">
             <a href="#">فیس بک</a> | <a href="#">واٹس ایپ</a>
         </div>
-        <a href="https://wa.me/923XXXXXXXXX" target="_blank" class="whatsapp-float">
-    <i class="fab fa-whatsapp"></i>
-</a>
-<a href="contact.html#faq" class="faq-float" title="اکثر پوچھے گئے سوالات">
-    <i class="fas fa-question-circle"></i>
-</a>
-
-<footer class="main-footer">
-    <div class="footer-links">
-        <a href="index.html">ہوم</a> | 
-        <a href="about.html">ہمارے بارے میں</a> | 
-        <a href="contact.html">رابطہ</a> | 
-        <a href="privacy.html" style="font-weight: bold; color: #ff9800;">پرائیویسی پالیسی</a> 
-    </div>
     </footer>
-
-    </footer>
+    
     <div id="cookie-banner" class="cookie-banner" style="display:none;">
-        <p>
+        <p class="urdu-content">
             ہم آپ کے تجربے کو بہتر بنانے کے لیے کوکیز کا استعمال کرتے ہیں۔ ہماری خدمات جاری رکھنے کے لیے براہ کرم ہماری 
             <a href="privacy.html" class="cookie-link">پرائیویسی پالیسی</a> 
             ملاحظہ فرمائیں۔
         </p>
-        <button id="accept-cookies" class="cookie-accept-btn">میں متفق ہوں</button>
+        <p class="english-content">
+            We use cookies to enhance your experience. Please view our 
+            <a href="privacy.html" class="cookie-link">Privacy Policy</a> 
+            to continue using our services.
+        </p>
+        <button id="accept-cookies" class="cookie-accept-btn urdu-content">میں متفق ہوں</button>
+        <button id="accept-cookies-en" class="cookie-accept-btn english-content">I Agree</button>
     </div>
     
-    </body>
-    <script src="script.js"></script> 
+    <a href="https://wa.me/923XXXXXXXXX" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="contact.html#faq" class="faq-float" title="اکثر پوچھے گئے سوالات">
+        <i class="fas fa-question-circle"></i>
+    </a>
+    
+    
+    <script>
+        // === 1. زبان ٹوگل فنکشن (Language Toggle Function) ===
+        const langToggleBtn = document.getElementById('lang-toggle-btn');
+        const body = document.body;
+
+        function updateContent(isEnglish) {
+            const urduElements = document.querySelectorAll('.urdu-content');
+            const englishElements = document.querySelectorAll('.english-content');
+
+            urduElements.forEach(el => {
+                // Determine display type based on tag name (to handle block vs inline)
+                el.style.display = isEnglish ? 'none' : el.tagName === 'LI' || el.tagName === 'A' || el.tagName === 'SPAN' ? 'inline' : 'block';
+            });
+            englishElements.forEach(el => {
+                el.style.display = isEnglish ? (el.tagName === 'LI' || el.tagName === 'A' || el.tagName === 'SPAN' ? 'inline' : 'block') : 'none';
+            });
+            
+            // Special handling for search bar visibility
+            const searchUrdu = document.getElementById('site-search');
+            const searchEnglish = document.getElementById('site-search-en');
+            if(searchUrdu) searchUrdu.style.display = isEnglish ? 'none' : 'block';
+            if(searchEnglish) searchEnglish.style.display = isEnglish ? 'block' : 'none';
+        }
+
+        function toggleLanguage() {
+            body.classList.toggle('english-mode');
+            const isEnglish = body.classList.contains('english-mode');
+            
+            // 1. Language State
+            if (isEnglish) {
+                localStorage.setItem('language', 'english');
+                langToggleBtn.textContent = 'اردو / Urdu';
+                document.documentElement.setAttribute('lang', 'en'); 
+                document.documentElement.setAttribute('dir', 'ltr');
+            } else {
+                localStorage.setItem('language', 'urdu');
+                langToggleBtn.textContent = 'English / اردو';
+                document.documentElement.setAttribute('lang', 'ur'); 
+                document.documentElement.setAttribute('dir', 'rtl'); 
+            }
+            
+            // 2. Content Switching
+            updateContent(isEnglish);
+        }
+        
+        if (langToggleBtn) {
+            langToggleBtn.addEventListener('click', toggleLanguage);
+        }
+
+        // پیج لوڈ ہونے پر پچھلی سیٹنگز اپلائی کریں
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedLang = localStorage.getItem('language');
+            const isEnglish = (savedLang === 'english');
+
+            if (isEnglish) {
+                // If English is saved, apply classes and update attributes immediately
+                body.classList.add('english-mode');
+                if (langToggleBtn) {
+                    langToggleBtn.textContent = 'اردو / Urdu';
+                }
+                document.documentElement.setAttribute('lang', 'en');
+                document.documentElement.setAttribute('dir', 'ltr');
+            } else {
+                 if (langToggleBtn) {
+                    langToggleBtn.textContent = 'English / اردو';
+                }
+            }
+            
+            // Apply initial content state based on saved language
+            updateContent(isEnglish);
+            
+            // کوکی بینر کو انیشیئلائز کریں
+            setupCookieBanner();
+        });
+
+        // === 2. کوکی بینر فنکشن (Cookie Banner Function) ===
+        function setupCookieBanner() {
+            const cookieBanner = document.getElementById('cookie-banner');
+            const acceptBtnUrdu = document.getElementById('accept-cookies');
+            const acceptBtnEnglish = document.getElementById('accept-cookies-en');
+
+            if (localStorage.getItem('cookiesAccepted') === 'true') {
+                return;
+            }
+
+            if (cookieBanner) {
+                 cookieBanner.style.display = 'flex';
+            }
+
+            const acceptCookie = () => {
+                localStorage.setItem('cookiesAccepted', 'true');
+                if (cookieBanner) {
+                    cookieBanner.style.display = 'none';
+                }
+            };
+            
+            if (acceptBtnUrdu) acceptBtnUrdu.addEventListener('click', acceptCookie);
+            if (acceptBtnEnglish) acceptBtnEnglish.addEventListener('click', acceptCookie);
+        }
+        
+    </script>
     
 </body>
 </html>
